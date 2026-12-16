@@ -11,8 +11,7 @@ Bugungi va kechagi asosiy **iqtisodiy, moliyaviy va siyosiy** yangiliklar — [K
 
 ## Run locally
 ```bash
-python3 scripts/fetch_news.py
-python3 -m http.server 8000   # open http://localhost:8000
+python3 server.py   # fetches fresh news, then open http://127.0.0.1:5000
 ```
 
 ## Publish
