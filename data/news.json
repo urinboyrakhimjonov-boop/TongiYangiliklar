@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T19:53+05:00",
+ "generated": "2026-12-17T03:29+05:00",
  "days": [
-  "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "sources": {
   "kun": {
@@ -19,6 +19,83 @@
   }
  },
  "items": [
+  {
+   "source": "kun",
+   "title": "Tramp yevropaliklarga Putinni eshittirdi",
+   "summary": "Mayamidagi G20 sammitida tarixiy voqea sodir boʻldi. Odatda dunyodagi eng boy davlatlar yigʻilib muzokara oʻtkazadigan iqtisodiy forumda mezbon AQSh prezidenti bir guruh mehmonlarni ular eshitishni istamagan odamning nutqini eshitishga amalda majbur qildi.",
+   "url": "https://kun.uz/news/2026/12/17/tramp-evropaliklarga-putinni-eshittirdi-65167",
+   "image": "https://storage.kun.uz/source/1/QNUsa5gTubWZa1SRHUELzVlN2tZXhEWg.jpg",
+   "section": "Jahon",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-17T00:54+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "В Ташкенте подорожает вывоз мусора: в «Махсустранс» объяснили, почему изменятся тарифы",
+   "summary": "Тариф увеличится на 2800 сумов в месяц на человека",
+   "url": "https://uz.kursiv.media/2026-12-16/v-tashkente-podorozhaet-vyvoz-musora-v-mahsustrans-obyasnili-pochemu-izmenyatsya-tarify/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-16T22:07+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Isroil Suriyadagi BMT tinchlikparvar kuchlarini yanglishib o‘qqa tutganini ma’lum qildi",
+   "summary": "BMTning ikki harbiysi halok bo‘lgan, yana 15 kishi jarohat olgan. Isroil armiyasi voqeadan afsusda ekanini bildirib, jabrlanganlarga yordam taklif qildi.",
+   "url": "https://daryo.uz/2026/12/16/isroil-suriyadagi-bmt-tinchlikparvar-kuchlarini-yanglishib-oqqa-tutganini-malum-qildi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/16/c8cbb30c8429d149a1ebcd1628248d0647f8d50761ec0adb0f88ef11b2c73b3a.webp",
+   "section": "Dunyo",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-16T22:00+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Chiqindi qarzi sabab elektr uchun toʻlovlarning cheklanishi vaqtincha toʻxtatiladi",
+   "summary": "Bunday qaror kuz-qish mavsumini betalafot oʻtkazish hamda yangi yil arafasida aholiga ortiqcha noqulaylik tugʻdirmaslik maqsadida qabul qilindi.",
+   "url": "https://kun.uz/news/2026/12/16/chiqindi-qarzi-sabab-elektr-uchun-tolovlarning-cheklanishi-vaqtincha-toxtatiladi-65157",
+   "image": "https://storage.kun.uz/source/1/fZ-lJCDRHwIcmd7en4mfJ5Q6rQ_hCikI.jpg",
+   "section": "Jamiyat",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-16T21:20+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Berlinda to‘rtta kvartirani noqonuniy yashovchilardan bo‘shatish uchun uch ming politsiyachi jalb etildi",
+   "summary": "Kun bo‘yi davom etgan operatsiya norozilik namoyishlariga sabab bo‘ldi. Politsiya 56 kishini qo‘lga oldi.",
+   "url": "https://daryo.uz/2026/12/16/berlinda-tortta-kvartirani-noqonuniy-yashovchilardan-boshatish-uchun-uch-ming-politsiyachi-jalb-etildi/",
+   "image": "https://gocdn.daryo.uz/og/2026/12/16/24d9632842a518ad76e82d34b7f9da34b918204b2e3082b9dd054ea1c19ef3f0.webp",
+   "section": "Dunyo",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-16T20:50+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Sud sobiq hokim Jahongir Ortiqxo‘jayevning 8 yil avvalgi qarorini haqiqiy emas deb topdi",
+   "summary": "Qaror bilan Toshkentdagi Bobur ko‘chasi, 7-uy o‘rnidagi yer ta’sischilari orasida Murod Nazarov bo‘lgan Universal Packing Masters MCHJga ko‘p qavatli turar joy qurish uchun ajratilgan edi. Sud bunda madaniy meros obyektlarini muhofaza qilish normalari va mulkdorlarning huquqlari buzilganini aniqladi",
+   "url": "https://daryo.uz/2026/12/16/sud-sobiq-hokim-jahongir-ortiqxojayevning-8-yil-avvalgi-qarorini-haqiqiy-emas-deb-topdi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/16/9751ac94533ee1cfb219118d31bfd7a466358be51e50cc040132987717d4c366.webp",
+   "section": "O‘zbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-16T20:39+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Chiqindi qarzi sabab elektr energiyasi uchun to‘lovlar 15-yanvargacha cheklanmaydi",
+   "summary": "Bu qaror kuz-qish mavsumini betalafot o‘tkazish hamda Yangi yil bayrami arafasida aholiga ortiqcha noqulaylik tug‘dirmaslik maqsadida qabul qilindi.",
+   "url": "https://daryo.uz/2026/12/16/chiqindi-xizmatlaridan-qarzdor-fuqarolarning-elektr-energiyasi-tolovlariga-cheklov-15-yanvargacha-toxtatildi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/16/e3c8f3b4d7fe097ce607f65a7fc357d2c8f269c7fa704518995994f84b0322b1.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-16T20:18+05:00"
+  },
   {
    "source": "kun",
    "title": "Isroil va Yevroittifoq aloqalarni tiklashga tayyor. Netanyahu ketishi bilan nimalar oʻzgaradi?",
@@ -55,7 +132,7 @@
   {
    "source": "kursiv",
    "title": "Экономика Узбекистана может вырасти до $320 млрд к 2030 году",
-   "summary": "Это выше цели, установленной стратегией «Узбекистан-2030»",
+   "summary": "Это выше цели, установленной Стратегией «Узбекистан-2030»",
    "url": "https://uz.kursiv.media/2026-12-16/ekonomika-uzbekistana-mozhet-vyrasti-do-320-mlrd-k-2030-godu/",
    "image": "",
    "section": "Новости",
@@ -80,7 +157,7 @@
    "summary": "Bosh vazir bu qarorni teleradiokompaniya faoliyatini saqlab qolish bilan izohladi. Tanqidchilar esa yig‘imni “televizion soliq” deb atamoqda.",
    "url": "https://daryo.uz/2026/12/16/britaniyada-barcha-xonadonlardan-bbc-uchun-majburiy-tolov-undiriladi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/16/d125399d2d3c63aea2a77a20bbc33f593de015c3f1510fbad19556dff6774af4.webp",
-   "section": "Dunyo",
+   "section": "dunyo",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-16T18:00+05:00"
@@ -91,7 +168,7 @@
    "summary": "Markaziy bank xorijiy valyutalarning o‘zbek so‘miga nisbatan 17-dekabrda amalda bo‘ladigan qiymatini e’lon qildi.",
    "url": "https://daryo.uz/2026/12/16/ozbekistonda-dollar-kursi-on-kunlik-osishdan-song-pasaydi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/14/896d3f2cea8b2649d26b5716c667942013bd906d377ace835768aba6b5bcba74.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-16T17:43+05:00"
@@ -121,10 +198,10 @@
   {
    "source": "daryo",
    "title": "O‘zbekiston Turkmaniston biznesini “Yangi Toshkent”ga investitsiya kiritishga chaqirdi",
-   "summary": "Ashxobodda turkmanistonlik tadbirkorlarga shahar loyihasi taqdim etildi. Hamkorlikning asosiy yo‘nalishlari sifatida uy-joy qurilishi, mehmonxona biznesi, turizm, ta’lim, tibbiyot va ijtimoiy infratuzilma belgilandi.",
+   "summary": "Ashxobodda turkmanistonlik tadbirkorlarga shahar loyihasi taqdim etildi. Hamkorlikning asosiy yo‘nalishlari sifatida uy-joy qurilishi, mehmonxona biznesi…",
    "url": "https://daryo.uz/2026/12/16/ozbekiston-turkmaniston-biznesini-yangi-toshkentga-investitsiya-kiritishga-chaqirdi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/16/c1f74587f6dcbd934c6938dabb0dc91e9c196b4664b083be4d8e443f9e0a221b.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-16T16:30+05:00"
@@ -135,7 +212,7 @@
    "summary": "Bekobod shahri hokimi Narimonjon Ismoilov hududda joylashgan bir necha metan zapravkada boʻlib, navbat kutib turgan haydovchilar bilan muloqot qildi.",
    "url": "https://kun.uz/news/2026/12/16/elga-kelgan-osh-bekobod-shahri-hokimi-haydovchilarni-sabr-qilishga-chaqirdi-65120",
    "image": "https://storage.kun.uz/source/1/qcelUwRortzXJG5ZybV_Z5xWs8Mj5wFs.jpg",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-16T16:20+05:00"
@@ -157,7 +234,7 @@
    "summary": "Aktivlar va majburiyatlarni baholash, pul oqimlari hamda qarzlar bo‘yicha xarajatlarni hisobga olishga oid yangi standartlar 2027-yil 1-yanvardan kuchga kiradi.",
    "url": "https://daryo.uz/2026/12/16/ozbekistonda-moliyaviy-hisobotning-uchta-milliy-standarti-tasdiqlandi/",
    "image": "https://gocdn.daryo.uz/large/2026/11/16/9040921c7a0305c98617755b2f857f749bd0d64865651f80935f3194ff3aa692.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-16T15:20+05:00"
@@ -165,10 +242,10 @@
   {
    "source": "daryo",
    "title": "Qishki taʼtilda talabalar uchun mahalliy aviaqatnovlarga 50 foizgacha chegirma beriladi",
-   "summary": "Uzbekistan Airways tomonidan oʻrta maxsus, kasb-hunar va oliy taʼlim tashkilotlari oʻquvchi va talabalari uchun barcha mahalliy aviaqatnovlarning ekonom klass tariflariga chegirma taqdim etiladi.",
+   "summary": "Uzbekistan Airways tomonidan oʻrta maxsus, kasb-hunar va oliy taʼlim tashkilotlari oʻquvchi va talabalari uchun barcha mahalliy aviaqatnovlarning ekonom klass…",
    "url": "https://daryo.uz/2026/12/16/qishki-tatilda-talabalar-uchun-mahalliy-aviaqatnovlarga-50-foizgacha-chegirma-beriladi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/16/a7f3745e71f5c1a07fe392101772c637fbdfcaef9eb1fc4355fc9fde0ad28d13.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-16T14:44+05:00"
@@ -185,37 +262,15 @@
    "published": "2026-12-16T13:40+05:00"
   },
   {
-   "source": "daryo",
-   "title": "“Elga kelgan osh-da endi”. Bekobod shahar hokimi metan shoxobchasida navbat kutayotgan haydovchilarni sabr qilishga chaqirdi",
-   "summary": "Narimonjon Ismoilov tungi vaqtda metan shoxobchalari faoliyatini o‘rganib, navbatda turgan haydovchilar bilan suhbatlashdi.",
-   "url": "https://daryo.uz/2026/12/16/elga-kelgan-osh-da-endi-bekobod-shahar-hokimi-metan-shoxobchasida-navbat-kutayotgan-haydovchilarni-sabr-qilishga-chaqirdi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/16/01f1a387886c20ecba41da8a06b6e3233ab16de675cfafe6c4aa5a78ce55cdf1.webp",
-   "section": "uzbekistan",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-16T13:22+05:00"
-  },
-  {
    "source": "kun",
    "title": "“Katta yigirmatalik” sammiti deklaratsiyasiz tugashiga bir baxya qoldi",
-   "summary": "Mayamidagi ikki kunlik sammit oʻz nihoyasiga yetarkan, yakuniy deklaratsiya imzolash-imzolanmasligi asosiy munozaraga aylandi. Sababi tomonlar savdo va iqlim siyosati, energetika boʻyicha aniq konsensusga borolmayotgan edi. Ammo Tramp Doral deklaratsiyasini eʼlon qildi. Shuning bilan sammit tugadi v",
+   "summary": "Mayamidagi ikki kunlik sammit oʻz nihoyasiga yetarkan, yakuniy deklaratsiya imzolash-imzolanmasligi asosiy munozaraga aylandi. Sababi tomonlar savdo va iqlim…",
    "url": "https://kun.uz/news/2026/12/16/katta-yigirmatalik-sammiti-deklaratsiyasiz-tugashiga-bir-baxya-qoldi-65101",
    "image": "https://storage.kun.uz/source/1/TWmqNZWTRNAzI7fOzYzFyFJf9kkCGxNi.jpg",
-   "section": "Jahon",
+   "section": "jahon",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-16T12:54+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "“Maxsustrans” Toshkentda chiqindi tariflari oshirilayotganiga izoh berdi",
-   "summary": "Davlat muassasasi deyarli uch yil davomida poytaxtda maishiy chiqindilarni olib chiqish xizmatlari narxi o‘zgarishsiz qolganini bildirib, ish faoliyati uchun…",
-   "url": "https://daryo.uz/2026/12/16/maxsustrans-toshkentda-chiqindi-tariflari-oshirilayotganiga-izoh-berdi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/16/73fe2617a6695e913adbd8832cc1033a95674926a4ef72025afed715c4a9b2da.webp",
-   "section": "uzbekistan",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-16T12:44+05:00"
   },
   {
    "source": "daryo",
@@ -359,336 +414,6 @@
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-16T08:00+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "AQSHda politsiyachi keksa ayolga elektroshoker qo‘llagani ortidan butun bo‘lim xodimlari iste’foga chiqdi",
-   "summary": "Oklahomadagi kichik shaharchada yuz bergan voqea jamoatchilik noroziligiga sabab bo‘ldi. Politsiyachining harakatlari yuzasidan boshlangan tergov FQBga…",
-   "url": "https://daryo.uz/2026/12/15/aqshda-politsiyachi-keksa-ayolga-elektroshoker-qollagani-ortidan-butun-bolim-xodimlari-istefoga-chiqdi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/15/d4ffb2c32b598b0533cc996902081cc62bf82d5044060f8952b7095c328b4660.webp",
-   "section": "dunyo",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T23:50+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Qozogʻiston va Oʻzbekiston TRIPP infratuzilmasiga 350 million dollar investitsiya kiritadi - Tramp",
-   "summary": "Oʻzbekiston va Qozogʻiston TRIPP transport yoʻlagi boʻylab temir yoʻl va boshqa infratuzilma obyektlarini qurishga 350 million dollardan ortiq sarmoya kiritish…",
-   "url": "https://kun.uz/news/2026/12/15/qozogiston-va-ozbekiston-tripp-infratuzilmasiga-350-million-dollar-investitsiya-kiritadi-tramp-65002",
-   "image": "https://storage.kun.uz/source/1/mLLCFN9kmS7AxD0vYVvGxQGf27RFHxKX.webp",
-   "section": "jahon",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-15T22:08+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Benzin taqchilligiga qarshi choralar: importda byurokratiya qisqaradi",
-   "summary": "Oʻzbekistonda yoqilgʻi muammolari fonida benzin va suyultirilgan gaz taʼminotini yaxshilash boʻyicha vaqtinchalik choralar belgilandi. Benzin eksporti vaqtincha…",
-   "url": "https://kun.uz/news/2026/12/15/benzin-taqchilligiga-qarshi-choralar-importda-byurokratiya-qisqaradi-64768",
-   "image": "https://storage.kun.uz/source/1/RAujE9F_LzsoHtLuLHsOvvkoLZAk1H1T.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T22:00+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Shavkat Mirziyoyev G20 sammiti ishtirokchilari uchun rasmiy qabul marosimida ishtirok etdi",
-   "summary": "Prezident Shavkat Mirziyoyev rafiqasi bilan AQSh prezidenti Donald Trampning taklifiga binoan, G20 sammiti ishtirokchilari sharafiga Mar-a-Lago qarorgohida tashkil…",
-   "url": "https://kun.uz/news/2026/12/15/shavkat-mirziyoev-g20-sammiti-ishtirokchilari-uchun-rasmiy-qabul-marosimida-ishtirok-etdi-64999",
-   "image": "https://storage.kun.uz/source/1/zW0fmlRCSJiUxPmu-sNsuKHalKbZEfml.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T21:06+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Isroilning yangi hukumati: asosiy vazirlar kimlar va ular qanday siyosat yuritadi?",
-   "summary": "Ular orasida oʻlim jazosi tarafdori, moliya vazirligi rahbarligidagi ilk ayol hamda falastinliklar huquqlari uchun kurashchi ham bor.",
-   "url": "https://kun.uz/news/2026/12/15/isroilning-yangi-hukumati-asosiy-vazirlar-kimlar-va-ular-qanday-siyosat-yuritadi-64995",
-   "image": "https://storage.kun.uz/source/1/Rt8KX1shXcWobWCt_GJ3gIdPddN6faeE.jpg",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T20:43+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Urushning ko‘rinmas tovoni: Rossiya va Ukraina mehnat bozoridagi qiyinchiliklar",
-   "summary": "Nega Rossiyada ishsizlik rekord darajada pasaydi, Ukraina ishchi kuchi tanqisligiga qarshi qanday kurashmoqda? Iqtisodchilar migratsiyaning iqtisodiyotga…",
-   "url": "https://daryo.uz/2026/12/15/urushning-korinmas-tovoni-rossiya-va-ukraina-mehnat-bozoridagi-qiyinchiliklar/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/15/bc0d8122aa87f0d67fca6a092b0c3f2013f5d369254f361824b889ca31f19d9f.webp",
-   "section": "dunyo",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T20:38+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Norvegiya Ukrainada yadroviy xavfsizlikni ta’minlash uchun 20 mln dollar ajratadi",
-   "summary": "Noyabrda 38 davlat mutaxassislari qishda Ukrainada yadroviy avariya xavfi ortishidan ogohlantirgan edi.",
-   "url": "https://daryo.uz/2026/12/15/norvegiya-ukrainada-yadroviy-xavfsizlikni-taminlash-uchun-20-mln-dollar-ajratadi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/15/136c7dba15e93d0b105883b992bfad1a658364221df5f8db50ca0d997202593b.webp",
-   "section": "dunyo",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-15T20:13+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "G20 sammitida Markaziy Osiyoda tinchlik va farovonlikni mustahkamlashga qaratilgan deklaratsiya imzolanadi",
-   "summary": "Oq uyning xabar berishicha, Armaniston, Ozarboyjon, Qozogʻiston va Oʻzbekiston rahbarlari Markaziy Osiyo hamda Janubiy Kavkazda «barqaror tinchlik va farovonlik»ni…",
-   "url": "https://kun.uz/news/2026/12/15/g20-sammitida-markaziy-osiyoda-tinchlik-va-farovonlikni-mustahkamlashga-qaratilgan-deklaratsiya-imzolanadi-64993",
-   "image": "https://storage.kun.uz/source/1/MTgk9QWNgs0yA8hDZpEnseTqtokHO5OH.jpg",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T20:04+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Bogʻcha va maktabga ishga kirishda yangi tartib va hududlarda gaz isteʼmoli limiti - mahalliy dayjest",
-   "summary": "Bogʻcha va maktabga ishga kirish tartibi oʻzgaradi. Hududlarda gaz isteʼmoli limiti belgilangani maʼlum boʻldi. Oliygohlarning 2026-yilgi milliy reytingi eʼlon…",
-   "url": "https://kun.uz/news/2026/12/15/bogcha-va-maktabga-ishga-kirishda-yangi-tartib-va-hududlarda-gaz-istemoli-limiti-mahalliy-dayjest-64989",
-   "image": "https://storage.kun.uz/source/1/zVog63tzziS8jAWYJTRonnoEaD8LcKHh.jpg",
-   "section": "uzbekiston",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T19:49+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Xitoylik talaba Putinning qiziga tegishli ofis yaqinidagi havo mudofaa tizimlarini ko‘rsatdi (foto)",
-   "summary": "Suratlar Moskvadagi universitet binosidan olingan. Ularda S-400 raketa tizimlari va dronlardan himoyalanishga mo‘ljallangan “Pansir” majmualari aks etgan.",
-   "url": "https://daryo.uz/2026/12/15/xitoylik-talaba-putinning-qiziga-tegishli-ofis-yaqinidagi-havo-mudofaa-tizimlarini-korsatdi-foto/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/15/acb153157113ed3b6d800a9ab2b1d32def0f016efab21bbae247d0d1f2125b6b.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T19:15+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Toshkentda chiqindi tariflari 33,3 foizga oshadi",
-   "summary": "Xalq deputatlari Toshkent shahar kengashi 2027-yil 1-yanvardan boshlab kuchga kiradigan chiqindi tariflarini tasdiqladi. Narxlar 33,3 foizga oshadi.",
-   "url": "https://kun.uz/news/2026/12/15/toshkentda-chiqindi-tariflari-333-foizga-oshadi-64974",
-   "image": "https://storage.kun.uz/source/1/DFbPHpcwE8y2yEWfeQjBFHvyw9uIEDm2.webp",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T18:14+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Курс доллара на 16 декабря вырос до 12 213 сумов",
-   "summary": "Курс евро — 13 107,08 сума",
-   "url": "https://uz.kursiv.media/2026-12-15/kurs-dollara-na-16-dekabrya/",
-   "image": "",
-   "section": "Новости",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-15T17:46+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Yevro banknotlarining yangi dizayni namoyish etildi",
-   "summary": "Yevropa markaziy banki yangi yevro banknotlarining dizaynini eʼlon qildi. 2002-yilda yagona Yevropa valyutasi naqd pul muomalasiga kiritilganidan buyon ilk bor…",
-   "url": "https://kun.uz/news/2026/12/15/evro-banknotlarining-yangi-dizayni-namoyish-etildi-64962",
-   "image": "https://storage.kun.uz/source/1/H8rxwcwOuP6Ktb0Q6uAaVQRBW1OGgj8o.jpg",
-   "section": "jahon",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-15T17:04+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Soliq qo‘mitasi isloh qilinadi: 302 trln so‘mlik vazifa va yanvar oxirigacha muddat",
-   "summary": "Hukumat soliq stavkalarini oshirmasdan byudjet daromadini 47 trln so‘mga ko‘paytirmoqchi, asosiy yuk soliqchilar zimmasiga tushadi.",
-   "url": "https://daryo.uz/2026/12/15/soliq-qomitasi-isloh-qilinadi-302-trln-somlik-vazifa-va-yanvar-oxirigacha-muddat/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/15/f1926b889fed35fe17bcde61fdf66e8e6dce4ffd22f478e9119dca83bea6994d.webp",
-   "section": "moliya",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-15T16:30+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Saqlab qolishdan oʻsishga: 407-qarordan keyin yengil sanoat",
-   "summary": "Jahon toʻqimachilik bozoridagi murakkab vaziyat sharoitida korxonalarni moliyaviy qoʻllab-quvvatlash bilan bir qatorda, mehnat unumdorligini oshirish, mahsulot…",
-   "url": "https://kun.uz/news/2026/12/15/saqlab-qolishdan-osishga-407-qarordan-keyin-engil-sanoat-64946",
-   "image": "https://storage.kun.uz/source/1/CZ9jSqkEhNQPHK4y3Wbhif_mgwud_0GD.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T16:00+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Korxonalar avtomobiliga logotip joylashtirish uchun yig‘im to‘lamaydi",
-   "summary": "Buning uchun davlat xizmatlari portali orqali elektron xabarnoma yuborish yetarli, reklama joyi pasporti esa avtomatik shakllantiriladi.",
-   "url": "https://daryo.uz/2026/12/15/korxonalar-avtomobiliga-logotip-joylashtirish-uchun-yigim-tolamaydi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/15/dddf1a54bfaea07ceaffd2cfd75b95c53b2d7ff5805b42b46a9939d77d48c82f.webp",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T14:58+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Qushlar, daryolar va YI binolari: yevro banknotalarining yangi dizayni namoyish etildi (foto)",
-   "summary": "Muomalaga kiritilishi kutilayotgan kupyuralarni qalbakilashtirish qiyin, ajratib olish esa oson bo‘ladi. Bundan tashqari, yangi dizayn ko‘rish qobiliyati zaif…",
-   "url": "https://daryo.uz/2026/12/15/qushlar-daryolar-va-yi-binolari-yevro-banknotalarining-yangi-dizayni-namoyish-etildi-foto/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/15/b8da0c3d9e90bb94ec60126a0209e29232207d300a8787d89d04696af958017f.webp",
-   "section": "dunyo",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-15T14:21+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Saida Mirziyoyeva Oʻzbekistonning G20 sammitidagi ishtiroki ahamiyatini taʼkidladi",
-   "summary": "Prezident administratsiyasi rahbari Saida Mirziyoyeva Oʻzbekistonning G20 sammitidagi ishtirokini mamlakatning global miqyosda tutgan oʻrni eʼtirofi sifatida…",
-   "url": "https://kun.uz/news/2026/12/15/saida-mirziyoeva-ozbekistonning-g20-sammitidagi-ishtiroki-ahamiyatini-takidladi-64927",
-   "image": "https://storage.kun.uz/source/1/KwlFL4aFjOeLHQRN3nbLxNnfyRKJEF_J.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T12:05+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Hududlarga gaz isteʼmoli limitlari belgilandi. Vazir buning sabablarini tushuntirdi",
-   "summary": "Oʻzbekistonda ichki isteʼmol uchun mavjud tabiiy gaz oʻtgan yilga nisbatan 12 foizga kamaygan. “Albatta, 12 foizlik kamayish oqibatsiz boʻlmaydi”, dedi energetika…",
-   "url": "https://kun.uz/news/2026/12/15/hududlarga-gaz-istemoli-limitlari-belgilandi-vazir-buning-sabablarini-tushuntirdi-64715",
-   "image": "https://storage.kun.uz/source/1/599xl8yXm_xTXiryozzXFMkoSf-Wpo4H.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T11:54+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Кофе много не бывает: Узбекистан увеличил его импорт на 21,3% за год",
-   "summary": "В январе–октябре 2026 года республика закупила за рубежом почти 5,8 тыс. тонн кофе на $44,8 млн",
-   "url": "https://uz.kursiv.media/2026-12-15/import-kofe/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-15T11:32+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Qoraqalpogʻiston sogʻliqni saqlash vaziri tayinlandi",
-   "summary": "Nukus shahridagi xususiy klinika rahbari, tibbiyot fanlari nomzodi Rustam Sodiqov Qoraqalpogʻiston Respublikasi sogʻliqni saqlash vaziri etib tayinlandi.",
-   "url": "https://kun.uz/news/2026/12/15/qoraqalpogiston-sogliqni-saqlash-vaziri-tayinlandi-64918",
-   "image": "https://storage.kun.uz/source/1/aScskhtEUm7villmWdf5sHEXJX5AOmc0.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T11:27+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "В Узбекистане бизнесу снизят соцналог до 1% за наем учащихся техникумов",
-   "summary": "Льгота будет действовать с сентября 2027 года до начала января 2030 года",
-   "url": "https://uz.kursiv.media/2026-12-15/v-uzbekistane-biznesu-snizyat-socznalog-do-1-za-naem-uchashhihsya-tehnikumov/",
-   "image": "",
-   "section": "Банки и финансы",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-15T11:16+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Yevropaning ikki davlatida keksalar yoshroq avloddan koʻproq daromad oldi",
-   "summary": "2025-yilda Yevropaning aksariyat davlatlarida 65 va undan katta yoshdagilarning daromadi yoshroq aholinikidan kam boʻlgan. Biroq Lyuksemburg va Ispaniyada…",
-   "url": "https://kun.uz/news/2026/12/15/evropaning-ikki-davlatida-keksalar-yoshroq-avloddan-koproq-daromad-oldi-64900",
-   "image": "https://storage.kun.uz/source/1/VMbYSTeKxQz_sLBibEOQDocjDlyX0TIJ.webp",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T11:10+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "G20 sammiti: Yevropa yetakchilari Putinni urushni toʻxtatishga chaqirdi",
-   "summary": "Rossiya prezidenti sammitda video aloqa orqali nutq so‘zladi. Germaniya kansleri neytral hududda sulh muzokaralarini o‘tkazishga chaqirdi. Yevrokomissiya…",
-   "url": "https://daryo.uz/2026/12/15/g20-sammiti-yevropa-yetakchilari-putinni-urushni-toxtatishga-chaqirdi/",
-   "image": "https://gocdn.daryo.uz/og/uploads/17/17b993fa630e1e5f0c65fe78225a143f67c56d8cfdd837a11922c3029d2b54a7.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T10:45+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Kolumbiya Kuba va yana bir davlat bilan diplomatik aloqani uzdi",
-   "summary": "Har ikki davlatning diplomatlariga mamlakatni tark etish uchun 24 soat vaqt berildi. Kolumbiya prezidenti “avtoritar ma’muriyatlar” bilan aloqalar davom…",
-   "url": "https://daryo.uz/2026/12/15/kolumbiya-kuba-va-yana-bir-davlat-bilan-diplomatik-aloqani-uzdi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/15/fe4611a2d97c141730ead2506251b8065efa0fc729c00e1d3f2c5a67eeb0ea20.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-15T10:20+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Nega dunyo mamlakatlari qarzga botib boryapti?",
-   "summary": "Global davlat qarzi har 39 kunda qariyb 1 trln dollarga oshyapti. 2026-yilning yakunida mazkur koʻrsatkich 121 trln dollardan kattalashishi va jahon yalpi ichki…",
-   "url": "https://kun.uz/news/2026/12/15/nega-dunyo-mamlakatlari-qarzga-botib-boryapti-64747",
-   "image": "https://storage.kun.uz/source/1/nZI_t6QYsGBKaH_XAr0Cfp2zEPzQ2m5p.png",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T10:15+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Узбекистан и Сингапур ускорят работу над соглашением о свободной торговле",
-   "summary": "Договоренность об этом достигнута на встрече лидеров двух стран в Майами",
-   "url": "https://uz.kursiv.media/2026-12-15/uzbekistan-i-singapur-uskoryat-rabotu-nad-soglashenie-o-svobodnoj-torgovle/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-15T10:03+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Ayrim tadbirkorlar uchun soliq stavkasi 1 foizga tushiriladi",
-   "summary": "Oʻzbekistonda ayrim toifadagi tadbirkorlar uchun soliq imtiyozlari belgilandi. Jumladan, texnikum oʻquvchilarini ishga qabul qilgan tadbirkorlar hamda 5-toifadagi…",
-   "url": "https://kun.uz/news/2026/12/15/ayrim-tadbirkorlar-uchun-soliq-stavkasi-1-foizga-tushiriladi-64893",
-   "image": "https://storage.kun.uz/source/1/qbfB3Ww_Evc6VaEIcMMCZn5lzD42hxvt.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-15T09:55+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Какие акции удивили инвесторов Узбекистана ростом до 38%",
-   "summary": "Фондовый индекс UPI снизился на 0,46% за неделю",
-   "url": "https://uz.kursiv.media/2026-12-15/fondovyi-rynok-uzbekistana-3/",
-   "image": "",
-   "section": "Инвестиции",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-15T09:00+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Oʻzbekiston va Vyetnam savdosi 500 million dollardan oshishi kutilmoqda",
-   "summary": "Oʻzbekiston va Vyetnam oʻrtasidagi tovar ayirboshlash hajmi soʻnggi ikki yilda ikki barobardan ziyod oʻsdi. Shavkat Mirziyoyev va To Lam Mayamidagi uchrashuvda…",
-   "url": "https://kun.uz/news/2026/12/15/ozbekiston-va-vetnam-savdosi-500-million-dollardan-oshishi-kutilmoqda-64843",
-   "image": "https://storage.kun.uz/source/1/nVA6O3zXQkaDTQ1AQuv7fvyeTrPjCbyQ.jpg",
-   "section": "uzbekiston",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-15T07:50+05:00"
   }
  ]
 }
