@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:39+05:00",
+ "generated": "2026-12-20T12:34+05:00",
  "days": [
   "2026-12-19",
   "2026-12-20"
@@ -19,6 +19,50 @@
   }
  },
  "items": [
+  {
+   "source": "daryo",
+   "title": "Kuba prezidenti “yerda doʻzax” boshlanishidan ogohlantirdi",
+   "summary": "Prezident AQSH bilan keskinlik ortayotgani fonida bayonot berdi, u Kuba hujumga uchrasa, oʻzini himoya qilishini ta’kidladi.",
+   "url": "https://daryo.uz/2026/12/20/kuba-prezidenti-yerda-dozax-boshlanishidan-ogohlantirdi/",
+   "image": "https://gocdn.daryo.uz/og/2026/12/20/f746018d1e5962e3db7e2bcdc35b5e2df3802532b2dcc18754f1415c2081855d.webp",
+   "section": "Dunyo",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-20T12:28+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Kreml kutmagan oqibat: betaraf davlatlar NATO safiga qoʻshildi",
+   "summary": "Rossiyaning Ukrainaga bostirib kirishi Yevropadagi xavfsizlik muvozanatini tubdan oʻzgartirdi: Shvetsiya va Finlandiya NATOga aʼzo boʻldi, Yevropa Ittifoqi esa jadal qurollanishga oʻtdi. Mayamidagi G20 sammitida Yevropa yetakchilari urushning davom etishida Moskvani aybladi, Kreml esa Gʻarbning Kiye",
+   "url": "https://kun.uz/news/2026/12/20/kreml-kutmagan-oqibat-betaraf-davlatlar-nato-safiga-qoshildi-65559",
+   "image": "https://storage.kun.uz/source/1/HTb3FIy6tS87Hogw8vZIftTHbQvwBcp4.jpg",
+   "section": "Jahon",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-20T11:00+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Мигрантам за рубежом разрешат платить взносы, чтобы получать пенсионный стаж в Узбекистане",
+   "summary": "Платежи можно будет совершать через специальное приложение",
+   "url": "https://uz.kursiv.media/2026-12-20/migrantam-za-rubezhom-razreshat-platit-vznosy-chtoby-poluchat-pensionnyj-stazh-v-uzbekistane/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-20T10:14+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Gaz tanqisligi, oʻqituvchilarga ustamalar va G20 davrasidagi Oʻzbekiston - hafta dayjesti",
+   "summary": "Energetika tizimi qishga tayyor emasligi maʼlum boʻldi: prezident maslahatchisi ishdan olinib, taʼlimda toʻrt haftalik taʼtil eʼlon qilindi. Pedagoglar uchun yangi ustamalar belgilandi: sertifikatga ega toʻrtta fan oʻqituvchilarining oyligi 1,5 barobarga oshadi. Oʻzbekiston prezidenti ilk marta Katt",
+   "url": "https://kun.uz/news/2026/12/20/gaz-tanqisligi-oqituvchilarga-ustamalar-va-g20-davrasidagi-ozbekiston-hafta-dayjesti-65649",
+   "image": "https://storage.kun.uz/source/1/MX0hmoYf4fe7JltC4zIw28f1hx9DlcNj.jpg",
+   "section": "Oʻzbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-20T08:55+05:00"
+  },
   {
    "source": "daryo",
    "title": "Jizzaxdagi mehmonxonada qariyb 6,7 mlrd so‘mlik tabiiy gazdan noqonuniy foydalanilgani aniqlandi",
@@ -121,10 +165,10 @@
   {
    "source": "daryo",
    "title": "BMTda yangi bosh kotib bo‘yicha kelishuvga erishilmadi. Endi vaqtinchalik rahbar tanlanadi",
-   "summary": "Antoniu Guterrishning vakolat muddati 31-dekabrda tugaydi. Biroq Xavfsizlik kengashi unga hali ham voris topolmadi. Tashkilotni vaqtincha boshqarib turish uchun gayanalik buxgalter nomzodi ko‘rilmoqda.",
+   "summary": "Antoniu Guterrishning vakolat muddati 31-dekabrda tugaydi. Biroq Xavfsizlik kengashi unga hali ham voris topolmadi. Tashkilotni vaqtincha boshqarib turish…",
    "url": "https://daryo.uz/2026/12/19/bmtda-yangi-bosh-kotib-boyicha-kelishuvga-erishilmadi-endi-vaqtinchalik-rahbar-tanlanadi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/19/298e0fd9d0b02b1798709f1d34c8cf77825bf093e26bf274366b220fda8817dc.webp",
-   "section": "Dunyo",
+   "section": "dunyo",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-19T20:00+05:00"
@@ -132,10 +176,10 @@
   {
    "source": "daryo",
    "title": "Buxoro va Farg‘ona Soliq boshqarmalarining mas’ul shaxslari korrupsiya holatlari ortidan ishdan olindi",
-   "summary": "Ikki viloyatda to‘rt nafar xodim hisoblangan soliq summalarini kamaytirib berish evaziga pora olayotgan vaqtda qo‘lga tushgan. Viloyat soliq boshqarmalari boshliqlariga hayfsan e’lon qilindi.",
+   "summary": "Ikki viloyatda to‘rt nafar xodim hisoblangan soliq summalarini kamaytirib berish evaziga pora olayotgan vaqtda qo‘lga tushgan. Viloyat soliq boshqarmalari…",
    "url": "https://daryo.uz/2026/12/19/buxoro-va-fargona-soliq-boshqarmalarining-masul-shaxslari-korrupsiya-holatlari-ortidan-ishdan-olindi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/19/1a9df728a25adf80b9130d2a9bbfb7615efca856c2805356384b1125cf27354d.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-19T19:40+05:00"
@@ -187,10 +231,10 @@
   {
    "source": "daryo",
    "title": "Farg‘onada tarix fani o‘qituvchisi oyiga 30 million so‘m maosh olayotgani ma’lum bo‘ldi",
-   "summary": "15 yillik ish tajribasiga ega pedagog milliy sertifikat, yuqori natijalari uchun belgilangan ustamalar hamda direktor va vazir jamg‘armalari hisobidan oylik daromadini 2500 dollarga yetkazgan.",
+   "summary": "15 yillik ish tajribasiga ega pedagog milliy sertifikat, yuqori natijalari uchun belgilangan ustamalar hamda direktor va vazir jamg‘armalari hisobidan oylik…",
    "url": "https://daryo.uz/2026/12/19/fargonada-tarix-fani-oqituvchisi-oyiga-30-million-som-maosh-olayotgani-malum-boldi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/19/03e853153dbe265714018b521573d20b6f0eafd29a98d4fbb81244d723e32da5.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-19T16:56+05:00"
@@ -198,10 +242,10 @@
   {
    "source": "kun",
    "title": "Dendrologiya bogʻlari - yashil kelajak va ekologik barqarorlik maskani",
-   "summary": "Bugun dunyo miqyosida iqlim oʻzgarishi, havo ifloslanishi, suv tanqisligi va biologik xilma-xillikning qisqarishi eng dolzarb ekologik muammolardan biriga aylanmoqda. Bunday sharoitda yashil hududlarni koʻpaytirish bilan birga, ularni ilmiy asosda tashkil etish va muhofaza qilish ham muhim ahamiyat ",
+   "summary": "Bugun dunyo miqyosida iqlim oʻzgarishi, havo ifloslanishi, suv tanqisligi va biologik xilma-xillikning qisqarishi eng dolzarb ekologik muammolardan biriga…",
    "url": "https://kun.uz/news/2026/12/19/dendrologiya-boglari-yashil-kelajak-va-ekologik-barqarorlik-maskani-65599",
    "image": "https://storage.kun.uz/source/1/I0gh1i2zyTDwhOwH48qQcaiCbOytGX_R.jpg",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-19T16:30+05:00"
@@ -209,10 +253,10 @@
   {
    "source": "kun",
    "title": "Tokenlashtirilgan sukuk – nima u?",
-   "summary": "Aytaylik, meva eksport qiladigan korxonaning agrologistika markazi bor. Meva shu yerda saralanadi, qadoqlanadi, xaridorga joʻnatilguncha sovitkichli omborda saqlanadi. Pishiqchilikda ombor torlik qilib qoladi. Yoniga yana bittasini qurishga esa mablagʻ yetishmaydi. Nima qilsa boʻladi?",
+   "summary": "Aytaylik, meva eksport qiladigan korxonaning agrologistika markazi bor. Meva shu yerda saralanadi, qadoqlanadi, xaridorga joʻnatilguncha sovitkichli omborda…",
    "url": "https://kun.uz/news/2026/12/19/tokenlashtirilgan-sukuk-nima-u-65126",
    "image": "https://storage.kun.uz/source/1/tUNu1sLQsoHws06yCKFpZXNLEt4X0fkF.png",
-   "section": "Iqtisodiyot",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-19T16:26+05:00"
