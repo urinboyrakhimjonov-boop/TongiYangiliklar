@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T23:42+05:00",
+ "generated": "2026-12-21T03:06+05:00",
  "days": [
-  "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "sources": {
   "kun": {
@@ -19,6 +19,17 @@
   }
  },
  "items": [
+  {
+   "source": "daryo",
+   "title": "Namanganda 89 mln so‘mdan ortiq qalbaki pul aniqlandi",
+   "summary": "To‘raqo‘rg‘on va Yangi Namangan tumanlarida o‘tkazilgan tezkor tadbirlarda ikki nafar fuqaro ashyoviy dalillar bilan qo‘lga olindi.",
+   "url": "https://daryo.uz/2026/12/20/namanganda-89-mln-somdan-ortiq-qalbaki-pul-aniqlandi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/20/609a20dc22c94c92c8c94f9cb6a628d6eaefa3a27926ee38ee55b1138fa68793.webp",
+   "section": "O‘zbekiston",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-20T23:45+05:00"
+  },
   {
    "source": "kun",
    "title": "Qirgʻizistonda YEI sanksiyalari roʻyxatiga kiritilgan kompaniya faoliyati toʻxtatildi",
@@ -183,303 +194,6 @@
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-20T08:55+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Jizzaxdagi mehmonxonada qariyb 6,7 mlrd so‘mlik tabiiy gazdan noqonuniy foydalanilgani aniqlandi",
-   "summary": "Holat yuzasidan dalolatnoma tuzilib, sarflangan tabiiy gaz hajmi qonunchilikda belgilangan tartibda qayta hisob-kitob qilingan.",
-   "url": "https://daryo.uz/2026/12/19/jizzaxdagi-mehmonxonada-qariyb-6-7-mlrd-somlik-tabiiy-gazdan-noqonuniy-foydalanilgani-aniqlandi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/20/f66190bbe4ee77a084bbd0f88d3bc0d1194d2395ba8eabfb9a517c8e95eb794f.webp",
-   "section": "uzbekistan",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T23:59+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "“2027-yil Qozog‘iston va Yevropa Ittifoqi hamkorligi yili bo‘ladi” — Ursula fon der Lyayen",
-   "summary": "Yevropa komissiyasi rahbari kelasi yil aprelda Markaziy Osiyo bilan aloqalarni kuchaytirishga qaratilgan uchta yirik tadbir o‘tkazilishini ma’lum qildi.",
-   "url": "https://daryo.uz/2026/12/19/2027-yil-qozogiston-va-yevropa-ittifoqi-hamkorligi-yili-boladi-ursula-fon-der-lyayen/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/19/0e2589eca8ba2259e6bca052059ac7278f49fe64c6f4d2735f5361882b8099be.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T22:57+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Jizzaxda xonadondan 62 mingdan ortiq noqonuniy pirotexnika vositasi topildi",
-   "summary": "Zomin tumanida o‘tkazilgan tezkor tadbirda xorijda ishlab chiqarilgan, kelib chiqishini tasdiqlovchi hujjatlari bo‘lmagan sakkiz turdagi pirotexnika vositasi…",
-   "url": "https://daryo.uz/2026/12/19/jizzaxda-xonadondan-62-mingdan-ortiq-noqonuniy-pirotexnika-vositasi-topildi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/19/74e9cfc18f7eed54314bab44131c4d5ef942ac509c95721371ecb290c3e7a0ab.webp",
-   "section": "uzbekistan",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T22:41+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "NATO vakili yirik kompaniyalarga: «Urushga tayyorlaning»",
-   "summary": "NATOga aʼzo aksariyat davlatlar hukumatlari ham muhim infratuzilma obyektlarini boshqaruvchi operatorlar bilan ehtimoliy harbiy mojaroga tayyorgarlik koʻrish…",
-   "url": "https://kun.uz/news/2026/12/19/nato-vakili-yirik-kompaniyalarga-urushga-tayyorlaning-65653",
-   "image": "https://storage.kun.uz/source/1/45p8-vC12gJUUzKh0bT8fsXRfg0ciEPe.jpg",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T22:40+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Turkiyada gazeta va yangilik saytlarida SI yordamida avtomatik xabar yozish taqiqlandi",
-   "summary": "Mamlakatda rasmiy ma’lumotlarni joylashtirish tartibi yangilanib, kasbiy va intellektual mehnat aralashmagan, avtomatlashtirilgan kontentga chek qo‘yildi.",
-   "url": "https://daryo.uz/2026/12/19/turkiyada-gazeta-va-yangilik-saytlarida-si-yordamida-avtomatik-xabar-yozish-taqiqlandi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/19/5a51a5e797ef29ed490c73c5f5f83a360a7df13fbe0662cf7ba3fa9e08e241df.webp",
-   "section": "dunyo",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T22:20+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "AQShda Trampning Eronga qarshi harbiy operatsiya boshlash qarori yuzasidan tergov oʻtkaziladi",
-   "summary": "Qonun chiqaruvchilar Tramp maʼmuriyati nima sababdan mintaqadagi ittifoqchilar va hamkorlarni oʻz rejalari haqida oldindan xabardor qilmaganini aniqlamoqchi.",
-   "url": "https://kun.uz/news/2026/12/19/aqshda-trampning-eronga-qarshi-harbiy-operatsiya-boshlash-qarori-yuzasidan-tergov-otkaziladi-65651",
-   "image": "https://storage.kun.uz/source/1/NvfhROxGmgG2c4DJTJtT9S31mmq3ooGK.jpg",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T22:06+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Makron ikkinchi prezidentlik muddatida qancha daromad topgani ma’lum bo‘ldi",
-   "summary": "Fransiya prezidenti 2022-yil may oyidan buyon olgan maoshlari, investitsiya daromadlari hamda uyini ta’mirlash uchun sarflagan mablag‘larini rasman…",
-   "url": "https://daryo.uz/2026/12/19/makron-ikkinchi-prezidentlik-muddatida-qancha-daromad-topgani-malum-boldi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/19/9305bf3b4376bf5a3a909b4881bcda04c0bff2721fdf2af7ee28e7b4465f6de3.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T21:00+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "BMTda yangi bosh kotib bo‘yicha kelishuvga erishilmadi. Endi vaqtinchalik rahbar tanlanadi",
-   "summary": "Antoniu Guterrishning vakolat muddati 31-dekabrda tugaydi. Biroq Xavfsizlik kengashi unga hali ham voris topolmadi. Tashkilotni vaqtincha boshqarib turish…",
-   "url": "https://daryo.uz/2026/12/19/bmtda-yangi-bosh-kotib-boyicha-kelishuvga-erishilmadi-endi-vaqtinchalik-rahbar-tanlanadi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/19/298e0fd9d0b02b1798709f1d34c8cf77825bf093e26bf274366b220fda8817dc.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T20:00+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Internet orqali savdo qilishga doir yangi talablar joriy etildi",
-   "summary": "Mahsulotlar Internet orqali muomalaga kiritilganda taklifda ishlab chiqaruvchining toʻliq nomi va manzili, mahsulotni identifikatsiya qilish imkonini beradigan…",
-   "url": "https://kun.uz/news/2026/12/19/internet-orqali-savdo-qilishga-doir-yangi-talablar-joriy-etildi-65637",
-   "image": "https://storage.kun.uz/source/1/eWuw3PxpFU0gwl9wSOXOOXC-zVOlUTCa.webp",
-   "section": "biznes",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T19:21+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Может ли вирус Нипах распространиться по миру — оценка ВОЗ",
-   "summary": "С 7 по 17 декабря в индийском штате Телангана заразились семь человек, пятеро из них погибили",
-   "url": "https://uz.kursiv.media/2026-12-19/virus-nipah-i-voz/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-19T18:08+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Свадьба на 2,5 тыс. гостей обернулась штрафом на 4,4 млн сумов для кашкадарьинца",
-   "summary": "Для приготовления еды было использовано 2,5 тонн мяса",
-   "url": "https://uz.kursiv.media/2026-12-19/svadba-i-shtraf/",
-   "image": "",
-   "section": "Новости",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-19T17:01+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Geografiyani oʻzgartiradigan yoʻl: TRIPP Oʻzbekistonga nima beradi? | “Geosiyosat”",
-   "summary": "Besh yil avval Rossiya nazorat qilishiga kelishilgan Zangezur yoʻlagida bugun AQSh ishtirokidagi geoiqtisodiy loyiha shakllanmoqda. Toshkent kamida 150 million dollar…",
-   "url": "https://kun.uz/news/2026/12/19/geografiyani-ozgartiradigan-yol-tripp-ozbekistonga-nima-beradi-geosiyosat-65291",
-   "image": "https://storage.kun.uz/source/1/4G7VxPt8YEVSsBDXplPuz9MUH5hx-z9B.png",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T17:00+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Dendrologiya bogʻlari - yashil kelajak va ekologik barqarorlik maskani",
-   "summary": "Bugun dunyo miqyosida iqlim oʻzgarishi, havo ifloslanishi, suv tanqisligi va biologik xilma-xillikning qisqarishi eng dolzarb ekologik muammolardan biriga…",
-   "url": "https://kun.uz/news/2026/12/19/dendrologiya-boglari-yashil-kelajak-va-ekologik-barqarorlik-maskani-65599",
-   "image": "https://storage.kun.uz/source/1/I0gh1i2zyTDwhOwH48qQcaiCbOytGX_R.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T16:30+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Tokenlashtirilgan sukuk – nima u?",
-   "summary": "Aytaylik, meva eksport qiladigan korxonaning agrologistika markazi bor. Meva shu yerda saralanadi, qadoqlanadi, xaridorga joʻnatilguncha sovitkichli omborda…",
-   "url": "https://kun.uz/news/2026/12/19/tokenlashtirilgan-sukuk-nima-u-65126",
-   "image": "https://storage.kun.uz/source/1/tUNu1sLQsoHws06yCKFpZXNLEt4X0fkF.png",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T16:26+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Интернет-магазины в Узбекистане обяжут указывать, кто и где произвел товар",
-   "summary": "Закон об этом вступит в силу с декабря будущего года",
-   "url": "https://uz.kursiv.media/2026-12-19/internet-torgovlya-v-uzbekistane/",
-   "image": "",
-   "section": "Новости",
-   "topic": "politics",
-   "lang": "ru",
-   "published": "2026-12-19T16:04+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Xorijda shartnomasiz ishlayotgan migrantlarga ham ish staji uchun soliq toʻlash imkoniyati beriladi",
-   "summary": "Xorijda ish beruvchi bilan mehnat shartnomasi tuzmasdan ishlayotgan Oʻzbekiston fuqarolari ixtiyoriy ravishda ijtimoiy soliq toʻlab, ish stajiga ega boʻlishi mumkin…",
-   "url": "https://kun.uz/news/2026/12/19/xorijda-shartnomasiz-ishlayotgan-migrantlarga-ham-ish-staji-uchun-soliq-tolash-imkoniyati-beriladi-65606",
-   "image": "https://storage.kun.uz/source/1/-uEhmxsGR-cc8I277Ah4k4XvDULqsT0z.webp",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T15:33+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Maduroning qo‘lga olinishi ortidan 400 ming dollar ishlab topgan AQSH harbiysi firibgarlikda aybdor deb topildi",
-   "summary": "Harbiyning advokatlari uning Maduro hokimiyatdan ag‘darilishiga pul tikkanini inkor etmadi. Biroq ular Van Dayk xizmat vazifasi davomida olgan maxfiy…",
-   "url": "https://daryo.uz/2026/12/19/maduroning-qolga-olinishi-ortidan-400-ming-dollar-ishlab-topgan-aqsh-harbiysi-firibgarlikda-aybdor-deb-topildi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/19/a0a9a4ff3d67fc70ecb6c36d7fe31059c2651ab5345a77d1780015e57e4a84ed.webp",
-   "section": "dunyo",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-19T15:07+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "В Минэнерго опровергли информацию о работе газовых заправок с 10:00 до 16:00",
-   "summary": "Курсирующая информация о новом графике работы заправок относится к прошлом году",
-   "url": "https://uz.kursiv.media/2026-12-19/grafik-raboty-metanovyh-zapravok/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-19T15:01+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Metan-shoxobchalarning ish tartibini hokimliklar belgilaydi - Energetika vazirligi",
-   "summary": "Haydovchilarga metan-shoxobchalarning ish jadvaliga oid maʼlumotlarni hududiy hokimliklar va shoxobchalarning ijtimoiy tarmoqlardagi sahifalari orqali kuzatib borish…",
-   "url": "https://kun.uz/news/2026/12/19/metan-shoxobchalarning-ish-tartibini-hokimliklar-belgilaydi-energetika-vazirligi-65603",
-   "image": "https://storage.kun.uz/source/1/ybF0QoCUYUAJGjVvFI2KCZhI8XAewAxr.webp",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T14:51+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Saneg litsenziyasi bekor qilindi, aktivlari davlat tasarrufidagi kompaniyaga oʻtkazilayotgani aytilmoqda",
-   "summary": "«Sanoat energetika guruhi»ga geologiya-qidiruv ishlarini amalga oshirish uchun ajratilgan 26 ta blok hamda uglevodorodlarni qazib olishga moʻljallangan 104 ta kon…",
-   "url": "https://kun.uz/news/2026/12/19/saneg-litsenziyasi-bekor-qilindi-aktivlari-davlat-tasarrufidagi-kompaniyaga-otkazilayotgani-aytilmoqda-65601",
-   "image": "https://storage.kun.uz/source/1/RJoyaWOOdkBza1Q-adI_prudcd5PE_Y4.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T14:10+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Shveysariyada benzinni tejash maqsadida elektromobillar tezligini cheklash taklif etildi",
-   "summary": "Neft mahsulotlari yetkazib berishdagi uzilishlar fonida Shveysariya hukumati qo‘shimcha tejash choralarini tayyorladi. Avtomagistrallarda maksimal tezlikni…",
-   "url": "https://daryo.uz/2026/12/19/shveysariyada-benzinni-tejash-maqsadida-elektromobillar-tezligini-cheklash-taklif-etildi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/19/91f7554b40645818e3c183b5501e9be19ebf5e428b7b4859813dc83397c813a9.webp",
-   "section": "dunyo",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T12:35+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "«Uztex Group» aksiyalarining 51 foizi 100 mln dollarga sotildi",
-   "summary": "17-dekabr kuni fond birjasida Oʻzbekistondagi eng yirik trikotaj kiyim ishlab chiqaruvchilardan biri - «Uztex Group»ning nazorat paketi 1,22 trln soʻmga (qariyb 100…",
-   "url": "https://kun.uz/news/2026/12/19/uztex-group-aktsiyalarining-51-foizi-100-mln-dollarga-sotildi-65587",
-   "image": "https://storage.kun.uz/source/1/AKxA_ADqNPANnqAp5CfPQHVe0w23lD7_.jpg",
-   "section": "uzbekiston",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-19T11:55+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Зима без платежей: кому в Узбекистане дадут передышку по автокредитам",
-   "summary": "Срок отсрочки — от одного до трех месяцев",
-   "url": "https://uz.kursiv.media/2026-12-19/kreditnye-kanikuly/",
-   "image": "",
-   "section": "Новости",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-19T11:02+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "«Xitoydan qoʻrqmayman. Xatoni oʻzimizdan izlashimiz kerak» - «Nima dard?»da Xitoy investitsiyalari haqida",
-   "summary": "Iqtisodchi-xitoyshunos Azizbek Nigmanovning fikricha, Xitoy kapitalining kirib kelishi oʻz-oʻzidan xavf emas. Asosiy savol boshqa: Oʻzbekiston bu hamkorlikdan qanday…",
-   "url": "https://kun.uz/news/2026/12/19/xitoydan-qorqmayman-xatoni-ozimizdan-izlashimiz-kerak-nima-dardda-xitoy-investitsiyalari-haqida-65567",
-   "image": "https://storage.kun.uz/source/1/nXccSQZHj9rWvzbRBlmpygHwuZq8ACXy.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T10:49+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "«Ilgari biz haqimizda gapirishgan boʻlsa, bugun biz bilan maslahatlashishmoqda» - Bobur Bekmurodov",
-   "summary": "«Yangi Oʻzbekiston» partiyasining Qonunchilik palatasidagi fraksiyasi aʼzosi Bobur Bekmurodov Oʻzbekistonning G20 sammitidagi ishtiroki va prezident tomonidan…",
-   "url": "https://kun.uz/news/2026/12/19/ilgari-biz-haqimizda-gapirishgan-bolsa-bugun-biz-bilan-maslahatlashishmoqda-bobur-bekmurodov-65562",
-   "image": "https://storage.kun.uz/source/1/rI-dZNuYqHyj8JUknDcWjs-ZHEsXCxAD.png",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T10:35+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Dunyoda qarz yuki boʻyicha yangi «rekordchi» paydo boʻladi",
-   "summary": "Xalqaro valyuta jamgʻarmasi (XVJ) prognoziga koʻra, 2026-yil oxiriga borib Sudanda davlat qarzining yalpi ichki mahsulotga (YAIM) nisbati 334,4 foizga yetadi…",
-   "url": "https://kun.uz/news/2026/12/19/dunyoda-qarz-yuki-boyicha-yangi-rekordchi-paydo-boladi-65540",
-   "image": "https://storage.kun.uz/source/1/sUO9V7kJ1NQdrSMogzT7OnqXjbYV9yBf.webp",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-19T09:50+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "NATO Rossiya chegarasiga 800 ming harbiy joylashtira oladi - Gerasimov",
-   "summary": "Rossiya Qurolli kuchlari Bosh shtabi boshligʻi Valeriy Gerasimovning maʼlum qilishicha, NATO Rossiyaning gʻarbiy chegaralari yaqinida bir oy ichida 300 ming nafargacha…",
-   "url": "https://kun.uz/news/2026/12/19/nato-rossiya-chegarasiga-800-ming-harbiy-joylashtira-oladi-gerasimov-65538",
-   "image": "https://storage.kun.uz/source/1/37ma4UpOUsELTmubIqxvjcsFhS6QoCEU.webp",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-19T09:40+05:00"
   }
  ]
 }
