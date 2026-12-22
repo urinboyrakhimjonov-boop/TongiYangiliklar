@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T22:31+05:00",
+ "generated": "2026-12-22T05:00+05:00",
  "days": [
-  "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "sources": {
   "kun": {
@@ -19,6 +19,28 @@
   }
  },
  "items": [
+  {
+   "source": "daryo",
+   "title": "“O‘zbekkonsert” Farg‘ona bo‘limining Mustaqillik bayrami uchun 550 mln so‘mlik salyut xaridi natijalari bekor qilindi",
+   "summary": "Korrupsiyaga qarshi kurashish agentligi xaridda qonunbuzilishlar aniqladi. Tanlov hujjatlariga ko‘ra, g‘olib boshlang‘ich narxni 640 ming so‘mga, ikkinchi ishtirokchi esa bor-yo‘g‘i 1600 so‘mga tushirgan.",
+   "url": "https://daryo.uz/2026/12/21/ozbekkonsert-fargona-bolimining-mustaqillik-bayrami-uchun-550-mln-somlik-salyut-xaridi-natijalari-bekor-qilindi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/21/04ac6db6b39a2b0b0cc946f2648b950a3bc05fc92e22a18bfdc0cbf2effb30f3.webp",
+   "section": "O‘zbekiston",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-21T23:25+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "2026-yilning eng boy oilalari reytingi eʼlon qilindi",
+   "summary": "Walmart biznesining oʻsishi tufayli Uoltonlar oilasi eng badavlat sulolalar orasida yetakchiligini mustahkamladi, Fors koʻrfazi mamlakatlaridagi hukmron oilalarning umumiy boyligi esa 700 milliard dollardan oshdi. Bloomberg oʻzining yillik reytingida shunday maʼlumotlarni keltirdi.",
+   "url": "https://kun.uz/news/2026/12/21/2026-yilning-eng-boy-oilalari-reytingi-elon-qilindi-65854",
+   "image": "https://storage.kun.uz/source/1/QuHrD4_MSO9DfjE3w68Wljkb4nJjlVE4.jpg",
+   "section": "Iqtisodiyot",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-21T22:59+05:00"
+  },
   {
    "source": "daryo",
    "title": "Yevropa mudofaa kompaniyalari Rossiya tahdidi sabab xavfsizlik choralarini kuchaytirdi",
@@ -113,7 +135,7 @@
    "summary": "Markaziy bank xorijiy valyutalarning o‘zbek so‘miga nisbatan 22-dekabrda amalda bo‘ladigan qiymatini e’lon qildi.",
    "url": "https://daryo.uz/2026/12/21/ozbekistonda-dollar-kursi-ketma-ket-tortinchi-kun-pasaydi/",
    "image": "https://gocdn.daryo.uz/large/2026/10/05/7d24fafd265271a5797e9a485fd16e8245450579a7b09afa2ad84627b0908ef8.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-21T17:53+05:00"
@@ -121,10 +143,10 @@
   {
    "source": "daryo",
    "title": "Zo‘rlashda ayblangan saudiyalik diplomatlar Buyuk Britaniyadan qochib ketdi — OAV",
-   "summary": "Gumondorlardan biri dastlab voqea joyida hibsga olingan, biroq diplomatik daxlsizligi sabab qo‘yib yuborilgan. Ikki davlat o‘rtasida ekstraditsiya to‘g‘risida shartnoma mavjud emas.",
+   "summary": "Gumondorlardan biri dastlab voqea joyida hibsga olingan, biroq diplomatik daxlsizligi sabab qo‘yib yuborilgan. Ikki davlat o‘rtasida ekstraditsiya to‘g‘risida…",
    "url": "https://daryo.uz/2026/12/21/zorlashda-ayblangan-saudiyalik-diplomatlar-buyuk-britaniyadan-qochib-ketdi-oav/",
    "image": "https://gocdn.daryo.uz/large/2026/12/21/c301503aa2c572d19565c425fabca7d6019e57bacaa0b4079f68537bdcd21a75.webp",
-   "section": "Dunyo",
+   "section": "dunyo",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-21T17:43+05:00"
@@ -146,7 +168,7 @@
    "summary": "Senat uchun saylovlardagi magʻlubiyatdan keyin oʻtkazilgan qurultoyda vitse-prezident partiya tarafdorlarini «mamlakatni qutqarish»ga chaqirgan.",
    "url": "https://kun.uz/news/2026/12/21/yosh-konservatorlar-vensni-hushtakbozlik-bilan-qarshiladi-ong-qanotdagi-bolinish-kuchaymoqda-65811",
    "image": "https://storage.kun.uz/source/1/kwZ2frQnU0b22W_EQciGAYeeMDJ7L3rD.jpg",
-   "section": "Jahon",
+   "section": "jahon",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-21T17:07+05:00"
@@ -154,10 +176,10 @@
   {
    "source": "daryo",
    "title": "Eski tilla taqinchoqlarni maxsus korxonalarga sotgan fuqarolar 1 foiz daromad solig‘i to‘laydi",
-   "summary": "Oʻzbekistonda zargarlik byumlari ishlab chiqaruvchilarga xomashyo yetkazib berish tartibini soddalashtirish hamda qimmatbaho metallar norasmiy aylanmasini oldini olish maqsadida yangi tartib o‘rnatiladi.",
+   "summary": "Oʻzbekistonda zargarlik byumlari ishlab chiqaruvchilarga xomashyo yetkazib berish tartibini soddalashtirish hamda qimmatbaho metallar norasmiy aylanmasini…",
    "url": "https://daryo.uz/2026/12/21/eski-tilla-taqinchoqlarni-maxsus-korxonalarga-sotgan-fuqarolar-1-foiz-daromad-soligi-tolaydi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/21/e149104cdb906308eb0529d0dcfe094a1d954f965ea2bc0d9f70023ab6374f2c.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-21T17:03+05:00"
@@ -392,149 +414,6 @@
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-21T07:50+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Qirgʻizistonda YEI sanksiyalari roʻyxatiga kiritilgan kompaniya faoliyati toʻxtatildi",
-   "summary": "Yevropa Ittifoqi Qirgʻizistonga nisbatan ilk bor kriptoaktivlar orqali sanksiyalarni chetlab oʻtishga qarshi mexanizmni qoʻlladi.",
-   "url": "https://kun.uz/news/2026/12/20/qirgizistonda-ei-sanktsiyalari-royxatiga-kiritilgan-kompaniya-faoliyati-toxtatildi-65701",
-   "image": "https://storage.kun.uz/source/1/5fIHxIMDpPN90dvsVA-ss-LjFE_eg6qd.jpg",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T23:25+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "“Urushga tayyorlaning”. NATO Microsoft va boshqa texnologik gigantlarga murojaat qildi",
-   "summary": "Alyans urush boshlangan taqdirda IT kompaniyalari NATOga a’zo 32 davlatga uzluksiz xizmat ko‘rsata olishini aniqlash uchun muzokaralar olib bormoqda.",
-   "url": "https://daryo.uz/2026/12/20/urushga-tayyorlaning-nato-microsoft-va-boshqa-texnologik-gigantlarga-murojaat-qildi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/20/3db9680430d814944f1c1a361926a1aa6fcded2101da54a9b79a8c87e9940302.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T23:16+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Yosh konservatorlar AQSH vitse-prezidenti Jey Di Vensning nutqiga xalaqit berdi. Ular nimadan norozi?",
-   "summary": "Finiks shahrida o‘tkazilgan konservativ yoshlar anjumanida bir guruh ishtirokchilar hushtak chalib, vitse-prezidentga bir necha daqiqa davomida nutq…",
-   "url": "https://daryo.uz/2026/12/20/yosh-konservatorlar-aqsh-vitse-prezidenti-jey-di-vensning-nutqiga-xalaqit-berdi-ular-nimadan-norozi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/20/927d88675e5597e38cfb8d3c11760e51113081338073a59d186dd6f4cf7e42cb.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T22:55+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Sadir Japarovning boʻlajak prezident saylovidagi raqiblari maʼlum boʻldi",
-   "summary": "Qirgʻizistonda prezidentlik saylovi 2027-yil 27-yanvarga belgilangan. Prezidentlikka toʻqqiz nafar nomzod roʻyxatga olindi.",
-   "url": "https://kun.uz/news/2026/12/20/sadir-japarovning-bolajak-prezident-saylovidagi-raqiblari-malum-boldi-65699",
-   "image": "https://storage.kun.uz/source/1/4Si7c58RwDx9NTUtt7uQQSPmtmOZDE9d.webp",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T22:44+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "AQSh senati 65 yil ichida ilk bor mudofaa byudjetini tasdiqlamasligi mumkin",
-   "summary": "Demokratlar hujjatga Eronga qarshi harbiy operatsiyalarni cheklash toʻgʻrisidagi qoidani kiritishni talab qilgan. Biroq prezident maʼmuriyati bilan olib borilgan…",
-   "url": "https://kun.uz/news/2026/12/20/aqsh-senati-65-yil-ichida-ilk-bor-mudofaa-byudjetini-tasdiqlamasligi-mumkin-65697",
-   "image": "https://storage.kun.uz/source/1/GCACCtJE6c2f8k8uqYDD1gF59uYOwc48.jpg",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T22:03+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Oʻzbekiston va Xitoy tashqi ishlar vazirlari muzokara oʻtkazdi",
-   "summary": "Baxtiyor Saidov va Van I 2027-yilda Oʻzbekiston va Xitoy oʻrtasida diplomatik munosabatlar oʻrnatilganining 35 yilligini nishonlash boʻyicha tadbirlar rejasini…",
-   "url": "https://kun.uz/news/2026/12/20/ozbekiston-va-xitoy-tashqi-ishlar-vazirlari-muzokara-otkazdi-65694",
-   "image": "https://storage.kun.uz/source/1/QQ0gd1x1BGr9mkeZhbnYX9Ck1phUCih7.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T21:11+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Xitoyda elektr simlarini muzdan tozalovchi robot-dronlar ishga tushirildi",
-   "summary": "Yangi qurilma 10 daqiqada 500 metr elektr simini muzdan tozalay oladi. Texnologiya qishda elektr ta’minotidagi uzilishlarning oldini olishga yordam beradi.",
-   "url": "https://daryo.uz/2026/12/20/xitoyda-elektr-simlarini-muzdan-tozalovchi-robot-dronlar-ishga-tushirildi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/20/a624de5d78d71a72ad9703d452583846702212b3c297ee261dd4e62517262817.webp",
-   "section": "dunyo",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-20T19:11+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Детский омбудсман взял под контроль дело о групповом избиении подростка в Ташкенте",
-   "summary": "По факту произошедшего возбуждено уголовное дело",
-   "url": "https://uz.kursiv.media/2026-12-20/detskij-ombudsman-vzyal-pod-kontrol-delo-o-gruppovom-izbienii-podrostka-v-tashkente/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-20T17:03+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Zelenskiy AQSHga elchi tayinlashda qiynalmoqda — FT",
-   "summary": "Ukraina prezidenti elchilik lavozimini tajribali diplomatlar va sobiq vazirlarga taklif qilgan, biroq ularning barchasi rad javobini bergan. AQSHdagi Ukraina…",
-   "url": "https://daryo.uz/2026/12/20/zelenskiy-aqshga-elchi-tayinlashda-qiynalmoqda-ft/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/20/f2c8121edc055cfa9dc134099b58bd22c8986ea053f491c7808580d120ccbb95.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T15:50+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Zalujniy Ukraina prezidentligiga nomzod boʻlmoqchi — Bloomberg",
-   "summary": "U Rossiyaning 2022-yilda boshlagan bosqini davomida ikki yil Ukraina armiyasiga qo‘mondonlik qilgan. Zelenskiy bilan ziddiyat ortidan lavozimidan olinib…",
-   "url": "https://daryo.uz/2026/12/20/zalujniy-ukraina-prezidentligiga-nomzod-bolmoqchi-bloomberg/",
-   "image": "https://gocdn.daryo.uz/og/uploads/9a/9a989a9ad1930f2239177d6787cb0561cbea402807552d344748fae7a021ce1d.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T13:36+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Kuba prezidenti “yerda doʻzax” boshlanishidan ogohlantirdi",
-   "summary": "Prezident AQSH bilan keskinlik ortayotgani fonida bayonot berdi, u Kuba hujumga uchrasa, oʻzini himoya qilishini ta’kidladi.",
-   "url": "https://daryo.uz/2026/12/20/kuba-prezidenti-yerda-dozax-boshlanishidan-ogohlantirdi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/20/f746018d1e5962e3db7e2bcdc35b5e2df3802532b2dcc18754f1415c2081855d.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-20T12:28+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Мигрантам за рубежом разрешат платить взносы, чтобы получать пенсионный стаж в Узбекистане",
-   "summary": "Платежи можно будет совершать через специальное приложение",
-   "url": "https://uz.kursiv.media/2026-12-20/migrantam-za-rubezhom-razreshat-platit-vznosy-chtoby-poluchat-pensionnyj-stazh-v-uzbekistane/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-20T10:14+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Gaz tanqisligi, oʻqituvchilarga ustamalar va G20 davrasidagi Oʻzbekiston - hafta dayjesti",
-   "summary": "Energetika tizimi qishga tayyor emasligi maʼlum boʻldi: prezident maslahatchisi ishdan olinib, taʼlimda toʻrt haftalik taʼtil eʼlon qilindi. Pedagoglar uchun yangi…",
-   "url": "https://kun.uz/news/2026/12/20/gaz-tanqisligi-oqituvchilarga-ustamalar-va-g20-davrasidagi-ozbekiston-hafta-dayjesti-65649",
-   "image": "https://storage.kun.uz/source/1/MX0hmoYf4fe7JltC4zIw28f1hx9DlcNj.jpg",
-   "section": "uzbekiston",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-20T08:55+05:00"
   }
  ]
 }
