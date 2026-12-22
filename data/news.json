@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:55+05:00",
+ "generated": "2026-12-22T19:47+05:00",
  "days": [
   "2026-12-21",
   "2026-12-22"
@@ -20,23 +20,386 @@
  },
  "items": [
   {
+   "source": "kursiv",
+   "title": "В Узбекистане водителей призвали сообщать о завышенных ценах и некачественном топливе",
+   "summary": "В Узбекистане усилили контроль за ценами и качеством топлива на АЗС",
+   "url": "https://uz.kursiv.media/2026-12-22/v-uzbekistane-voditelej-prizvali-soobshhat-o-zavyshennyh-czenah-i-nekachestvennom-toplive/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-22T19:45+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Oshadigan soliqlar, 11 mlrd dollargacha qarz olish limiti: Senat 2027-yilgi byudjet qonunini ma’qulladi",
+   "summary": "O‘zbekiston kelasi yilda byudjet taqchilligini yopishga 85 trln so‘mgacha, investitsiya loyihalariga 4 mlrd dollar qarz olmoqchi. Yer qa’ridan foydalanish solig‘ining oshirilishi esa yoqilg‘i-energetika narxlariga ta’sir qilishi ehtimoli bor.",
+   "url": "https://daryo.uz/2026/12/22/oshadigan-soliqlar-11-mlrd-dollargacha-qarz-olish-limiti-senat-2027-yilgi-byudjet-qonunini-maqulladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/4415366d482d0ee04612ef84c7d7c9356774a69e69110ae9c87be5b21c700b53.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T19:23+05:00"
+  },
+  {
    "source": "kun",
-   "title": "Sindorov tezkor shaxmat boʻyicha chempionatda yarimfinalga chiqdi",
-   "summary": "Finalda u va Magnus Karlsen oʻrtasida toʻqnashuv boʻlishi mumkin.",
-   "url": "https://kun.uz/news/2026/12/22/sindorov-tezkor-shaxmat-boyicha-chempionatda-yarimfinalga-chiqdi-65933",
-   "image": "https://storage.kun.uz/source/1/LqKPc6hNaFcQ2BAB3-tLhsqD4ljI5tIW.jpg",
-   "section": "moliya",
+   "title": "2027-yildagi byudjet daromadlari prognozida oltin narxi 3050 dollardan hisoblandi - Jamshid Qoʻchqorov",
+   "summary": "Kelayotgan yilda oltin qazib olish hajmi oshishi kutilayotganiga qaramay, qimmatbaho metall sotishdan davlat byudjetiga tushumlar 39 foizga qisqargan. Bosh vazir oʻrinbosari Jamshid Qoʻchqorovning tushuntirishicha, bunga oltin narxini prognozlarda amaldagi bozor qiymatidan ancha past - 3050 dollarda",
+   "url": "https://kun.uz/news/2026/12/22/2027-yildagi-byudjet-daromadlari-prognozida-oltin-narxi-3050-dollardan-hisoblandi-jamshid-qochqorov-65996",
+   "image": "https://storage.kun.uz/source/1/DBw4iKdwHjeiHNNKUkEyKMM0mO6CdddG.jpg",
+   "section": "Iqtisodiyot",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T19:22+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Санэпидкомитет прокомментировал рост заболеваемости гриппом и ОРВИ в Узбекистане",
+   "summary": "Больше всего случаев зарегистрировано в Ташкенте",
+   "url": "https://uz.kursiv.media/2026-12-22/sanepidkomitet-prokommentiroval-rost-zabolevaemosti-grippom-i-orvi-v-uzbekistane/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-22T19:18+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Tabibning oʻzi bemor: IIB va bojxona shaxsga doir maʼlumotlarni tarqatmoqda",
+   "summary": "Bugun tunda Namangan shahrida nechta ichki ishlar xodimi xizmatga jalb qilingani va ularning joylashuv lokatsiyasini bilasizmi? Aslida xavfsizlikni taʼminlashga qaratilgan bu maʼlumot yovuz maqsadli kimsalar qoʻlida qanchalik jiddiy xavfga aylanishini-chi? Bojxona hamda ichki ishlar xodimlari shaxsg",
+   "url": "https://kun.uz/news/2026/12/22/tabibning-ozi-bemor-iib-va-bojxona-shaxsga-doir-malumotlarni-tarqatmoqda-65991",
+   "image": "https://storage.kun.uz/source/1/WoQtMgnMg-J30pxhNtje8Efw355j0l5t.jpg",
+   "section": "Jamiyat",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T19:13+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekistonda farzandli bo‘lgan otalarga ish haqi saqlanadigan 5 kunlik ta’til beriladi",
+   "summary": "Shuningdek, mehnat sohasida tazyiq va zo‘ravonlikdan jabrlangan xodimlarga 10 kunlik haq to‘lanadigan ta’til berish, ishga qabul qilishda esa buyruq chiqarish talabini bekor qilish nazarda tutilgan.",
+   "url": "https://daryo.uz/2026/12/22/ozbekistonda-farzandli-bolgan-otalarga-ish-haqi-saqlanadigan-5-kunlik-tatil-beriladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/070abadcd77f528588dffc0ba36cb8e8ff68c5a34bdf485c282111cdc2f76db0.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T19:10+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekistonda tibbiyot startaplariga 200 mln so‘mgacha mablag‘ ajratiladi",
+   "summary": "2027-yildan har yili 10 ta istiqbolli tibbiyot startapi tanlov asosida saralanib, davlat tibbiyot muassasalarida tajriba-sinovdan o‘tkaziladi.",
+   "url": "https://daryo.uz/2026/12/22/ozbekistonda-tibbiyot-startaplariga-200-mln-somgacha-mablag-ajratiladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/daef0495487551947f43ab0c5872dadc996abac836381d157e244b4235d0534e.webp",
+   "section": "O‘zbekiston",
    "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-22T18:33+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Обязательный соцналог для самозанятых предложили ввести в Узбекистане",
+   "summary": "Сенат одобрил поправки",
+   "url": "https://uz.kursiv.media/2026-12-22/soczialnyi-nalog/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-22T18:00+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "«Дайте гусю взлететь»: производители напитков попросили заморозить повышение акциза и отменить маркировку",
+   "summary": "В Институте по сокращению теневой экономики и фискальному анализу готовы изучить эффективность действующих мер",
+   "url": "https://uz.kursiv.media/2026-12-22/dajte-gusyu-vzletet-proizvoditeli-napitkov-poprosili-zamorozit-povyshenie-akcziza-i-otmenit-markirovku/",
+   "image": "",
+   "section": "Новости",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-22T17:58+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Elektromobil egalariga quvvatlash uchun keshbek berilishi mumkin",
+   "summary": "Energetika bozorini rivojlantirish va tartibga solish agentligi direktori Umid Mamadaminovning soʻzlariga koʻra, elektromobillar infratuzilmasini rivojlantirish boʻyicha alohida strategiya ishlab chiqilyapti. Bunda elektromobillarni quvvatlash uchun fuqarolarga keshbek berish ham koʻzda tutilgan.",
+   "url": "https://kun.uz/news/2026/12/22/elektromobil-egalariga-quvvatlash-uchun-keshbek-berilishi-mumkin-65981",
+   "image": "https://storage.kun.uz/source/1/7ERFXGW6DnmiGV8QFvheJAPuVHOJ6riY.webp",
+   "section": "Oʻzbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T17:48+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Узбекистан лидирует в Евразии по финансированию МФО: кто дает деньги",
+   "summary": "В 2025 году объем одобренного финансирования международных финансовых организаций для Узбекистана достиг $6,49 млрд",
+   "url": "https://uz.kursiv.media/2026-12-22/uzbekistan-lidiruet-v-evrazii-po-finansirovaniyu-mfo-kto-daet-dengi/",
+   "image": "",
+   "section": "Новости",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-22T17:43+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekistonda dollar kursi ketma-ket beshinchi kun pasaydi",
+   "summary": "Markaziy bank xorijiy valyutalarning o‘zbek so‘miga nisbatan 23-dekabrda amalda bo‘ladigan qiymatini e’lon qildi.",
+   "url": "https://daryo.uz/2026/12/22/ozbekistonda-dollar-kursi-ketma-ket-beshinchi-kun-pasaydi-2/",
+   "image": "https://gocdn.daryo.uz/large/2026/10/08/095b185ce3e6ce6c74a86987c80088b162eeef15b464f6377dd7394b912d5a48.webp",
+   "section": "O‘zbekiston",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-22T17:37+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Senat shaxsning tasvirga bo‘lgan huquqlarini himoya qilishga oid qonunni rad etdi",
+   "summary": "Senatorlar qonunning ayrim normalarida huquqiy noaniqliklar mavjudligini qayd etdi. Hujjat qayta ko‘rib chiqish uchun Qonunchilik palatasiga yuboriladi.",
+   "url": "https://daryo.uz/2026/12/22/senat-shaxsning-tasvirga-bolgan-huquqlarini-himoya-qilishga-oid-qonunni-rad-etdi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/f79619d9231c067f99ea0e0a8e6a688494d73e15dc894e009c3dfa895c575e9c.webp",
+   "section": "O‘zbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T17:34+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Курс доллара в Узбекистане на 23 декабря упал до 12 058 сумов",
+   "summary": "Курс российского рубля вырос на 0,69 сума, до 146,08 сума.",
+   "url": "https://uz.kursiv.media/2026-12-22/kurs-dollara-na-23-dekabrya/",
+   "image": "",
+   "section": "Новости",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-22T17:34+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "QQS to‘lash chegarasi 1 mlrd so‘mdan 5,28 mlrd so‘mga oshiriladi: Senat qonunni ma’qulladi",
+   "summary": "Xorijiy turistlarga xizmat ko‘rsatuvchi turoperatorlar uchun QQS stavkasi nolga tushiriladi, ayrim soliq hisobotlari avtomatik shakllanadi.",
+   "url": "https://daryo.uz/2026/12/22/qqs-tolash-chegarasi-1-mlrd-somdan-5-28-mlrd-somga-oshiriladi-senat-qonunni-maqulladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/012aff112f426a86f936d5840ddc499ff7c4c528bbe7025fc4caed01e70abb61.webp",
+   "section": "Iqtisodiyot",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T17:30+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "SpaceX va Mask amerikalik bolalarga kompaniya aksiyalarini sovgʻa qilmoqda",
+   "summary": "Ilon Mask va SpaceX kompaniyasi amerikalik 9,2 million nafar bolaga aksiyalarini tarqatdi. Aksiyalar AQShda har bir bola uchun ochilgan «Tramp hisob raqamlari»ga oʻtkazilgan.",
+   "url": "https://kun.uz/news/2026/12/22/spacex-va-mask-amerikalik-bolalarga-kompaniya-aktsiyalarini-sovga-qilmoqda-65975",
+   "image": "https://storage.kun.uz/source/1/V4N7VBZ-E9wlOtzOK3iDFYBFYy9gdrF4.jpg",
+   "section": "Jahon",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-22T17:28+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekiston yoqilg‘i bozorida narxlar oshirilishiga qarshi nazorat kuchaytirildi",
+   "summary": "Raqobat qo‘mitasi ichki bozorda yoqilgʻi mahsulotlarini realizatsiya qiluvchi xoʻjalik yurituvchi subyektlarni oʻzaro til biriktirgan holda narxlarni oshirish, mavjud mahsulotlarni savdoga chiqarmaslik orqali sunʼiy taqchillikni yuzaga keltirish kabi qonunchilik talablariga zid xatti-harakatlarga yo",
+   "url": "https://daryo.uz/2026/12/22/ozbekiston-yoqilgi-bozorida-narxlar-oshirilishiga-qarshi-nazorat-kuchaytirildi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/4de5c3dc2aa4cf41fc1e49c161118c424882fa9cab007469e9c08dc40361544f.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T16:40+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Senat 2026-yilgi davlat byudjetiga kiritilgan o‘zgartirishlarni ma’qulladi",
+   "summary": "O‘zgartirishlarda energetika sohasiga qo‘shimcha 1,7 trln so‘m ajratish, 37 ta og‘ir toifadagi tuman va 903 ta “og‘ir” mahalla infratuzilmasini yaxshilash xarajatlari hisobga olingan.",
+   "url": "https://daryo.uz/2026/12/22/senat-2026-yilgi-davlat-byudjetiga-kiritilgan-ozgartirishlarni-maqulladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/98cfb379a46aa7ac1c7a6005686638d505782f2ea0a32c0947d8a3031ad5d76c.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T16:37+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "«Toʻy» qilgan sunʼiy intellekt va gazni tejayotgan Eron – kun dayjesti",
+   "summary": "Oʻtgan kun davomida jahonda roʻy bergan eng asosiy voqea va yangiliklar sharhi bilan kundalik xabarnomada tanishtiramiz.",
+   "url": "https://kun.uz/news/2026/12/22/toy-qilgan-suniy-intellekt-va-gazni-tejayotgan-eron-kun-dayjesti-65953",
+   "image": "https://storage.kun.uz/source/1/AzKUDszGvmMhgKHOmev7KBxi6tgp189-.jpg",
+   "section": "Jahon",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T16:25+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Senat 2027-yilgi davlat byudjeti toʻgʻrisidagi qonunni maʼqulladi",
+   "summary": "2027-yilda davlat byudjeti xarajatlari 378,9 trln soʻm, daromadlari esa 416 trln soʻm boʻlishi kutilyapti. Davlat maqsadli jamgʻarmalari daromadlari byudjetlararo transfertlar hisobga olinmagan holda 89,8 trln soʻm, xarajatlari esa 172,2 trln soʻm miqdorida rejalashtirilmoqda.",
+   "url": "https://kun.uz/news/2026/12/22/senat-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-maqulladi-65966",
+   "image": "https://storage.kun.uz/source/1/DX7xMakJ3sbX38GLuimxzFGysNGo3wyI.jpg",
+   "section": "Iqtisodiyot",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T16:11+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Iqtisodiyot va moliya vazirligi amaldori xizmat xonasida narkotik bilan ushlangani aytilmoqda",
+   "summary": "21-dekabr kuni o‘tkazilgan tezkor tadbirda vazirlik departamentlaridan birining boshlig‘i qo‘lga olingan. Ishga aloqadorlikda gumonlanayotgan bo‘lim boshlig‘i…",
+   "url": "https://daryo.uz/2026/12/22/iqtisodiyot-va-moliya-vazirligining-yuqori-lavozimli-amaldori-xizmat-xonasida-giyohvand-modda-bilan-ushlangani-aytilmoqda/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/7b9b9cccd4d8d62137b5b8e71e5cf7c1fa387f6719a37d26ebd7df9e8bf1e995.webp",
+   "section": "uzbekistan",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T15:27+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "“AQSH meni Maduro kabi o‘g‘irlab ketishiga tayyorlangandik” — Grenlandiya bosh vaziri",
+   "summary": "Qo‘shma Shtatlar va Daniya o‘rtasidagi ziddiyat avjiga chiqqan paytda orol hukumati barcha ehtiyot choralari va eng yomon ssenariylarni ham muhokama qilgan.",
+   "url": "https://daryo.uz/2026/12/22/aqsh-meni-maduro-kabi-ogirlab-ketishiga-tayyorlangandik-grenlandiya-bosh-vaziri/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/b9c0960445a322959d52fe7d2fea491c5b81a81326b83c196592f6ee9eb1fbfe.webp",
+   "section": "dunyo",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T15:26+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Apokalipsisga tayyorgarlik: Sem Altman xavfsiz boshpana qurishga 30 mln dollar sarfladi",
+   "summary": "OpenAI rahbarining ranchosida portlashdan himoyalovchi eshiklar va ventilyatsiya tizimiga ega bunker bo‘lishi mumkin. Boshpana quruvchi kompaniya majmuadagi…",
+   "url": "https://daryo.uz/2026/12/22/apokalipsisga-tayyorgarlik-sem-altman-xavfsiz-boshpana-qurishga-30-mln-dollar-sarfladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/3c57892034dd336ec30f2a163e0fc57418e2d86f6ba0b50acd23dea235b55136.webp",
+   "section": "dunyo",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-22T14:58+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Oʻzbekistonda yaylovlarni ijaraga olmasdan qisqa muddat foydalanish mumkin bo‘ladi",
+   "summary": "Bu ko‘zda tutilgan “Yaylovlar to‘g‘risida”gi qonun loyihasi deputatlar tomonidan ikkinchi o‘qishda qabul qilinib, Senatga yuborildi.",
+   "url": "https://daryo.uz/2026/12/22/ozbekistonda-yaylovlarni-ijaraga-olmasdan-qisqa-muddat-foydalanish-mumkin-boladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/d3ccbc22d201aea6ac8d6458787aff965da29432a808d033198766da5df0f68c.webp",
+   "section": "uzbekistan",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T14:49+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Единый QR-код для оплаты покупок в Центральной Азии запустят в 2027 году",
+   "summary": "Инициатором проекта выступил Нацбанк Казахстана в октябре нынешнего года",
+   "url": "https://uz.kursiv.media/2026-12-22/edinyi-qr-kod-v-czentralnoi-azii/",
+   "image": "",
+   "section": "Банки и финансы",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-22T14:45+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "“Oltin narxi pasaysa, ayrim xarajatlar qisqaradi” — Jamshid Qoʻchqorov byudjet prognozi haqida",
+   "summary": "Oʻzbekiston 2027-yilgi davlat byudjeti hisob-kitobida bir troy unsiya oltin narxini 3 050 dollardan olmoqda. Holbuki, hozir jahon bozoridagi qiymat 3 650…",
+   "url": "https://daryo.uz/2026/12/22/oltin-narxi-pasaysa-ayrim-xarajatlar-qisqaradi-jamshid-qochqorov-byudjet-prognozi-haqida/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/7255e8f1a16b4e5c392411ac4d96ac85286149d2dc304e5cfdd0329714a8845d.webp",
+   "section": "iqtisodiyot",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-22T14:31+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Moliya vazirligining yuqori martabali amaldori xizmat xonasida narkotik bilan ushlandi – manba",
+   "summary": "Iqtisodiyot va moliya vazirligi departamentlaridan birining boshligʻi giyohvand moddalar bilan bogʻliq holat yuzasidan qoʻlga olingani aytilmoqda. Kun.uz manbasiga…",
+   "url": "https://kun.uz/news/2026/12/22/moliya-vazirligining-yuqori-martabali-amaldori-xizmat-xonasida-narkotik-bilan-ushlandi-manba-65950",
+   "image": "https://storage.kun.uz/source/1/TJHyNbcajI6uTjEkAM98KZSpvvjwnSzH.jpg",
+   "section": "uzbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T14:07+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "“Biz odamlar olib borayotgan so‘nggi urushni boshdan kechiryapmiz” — Ukraina sobiq mudofaa vaziri",
+   "summary": "Mixail Fedorov kelajakda jang maydonida odamlar o‘rnini robotlar va sun’iy intellekt egallashi haqida gapirdi.",
+   "url": "https://daryo.uz/2026/12/22/biz-odamlar-olib-borayotgan-songgi-urushni-boshdan-kechiryapmiz-ukraina-sobiq-mudofaa-vaziri/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/22/113db0710c04f3cac5d9343a381631eb3551b61553f9ff01ddb03504efcdbef8.webp",
+   "section": "dunyo",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T13:55+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "🔴LIVE: Kuba AQShni ogohlantirdi, Qrim koʻprigi zarbalar ostida | “Geosiyosat”",
+   "summary": "Isroilda hukumat almashinuvi ortidan diplomatik va milliy xavfsizlikka oid hujjatlar yoʻqolgani aytilmoqda. Ukraina Qrim koʻprigiga ketma-ket zarbalar berib…",
+   "url": "https://kun.uz/news/2026/12/22/live-kuba-aqshni-ogohlantirdi-qrim-koprigi-zarbalar-ostida-65942",
+   "image": "https://storage.kun.uz/source/1/eVB1RYPttrwIWgVQ3_2LGITDTsxYalee.jpg",
+   "section": "jahon",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T13:42+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Qishki taʼtilda oʻqituvchilarni maktabga kelishga majburlashga yoʻl qoʻyilmaydi – vazirlik",
+   "summary": "Qishki taʼtil davrida oʻqituvchilarga maktabga kelmay, masofadan ishlashga ruxsat berildi. Vazirlik hududiy boshqarmalarga xodimlarni isitilmayotgan binolarga…",
+   "url": "https://kun.uz/news/2026/12/22/qishki-tatilda-oqituvchilarni-maktabga-kelishga-majburlashga-yol-qoyilmaydi-vazirlik-65945",
+   "image": "https://storage.kun.uz/source/1/Mr-38QEm_z31ula3Ko8syqOmD-hk4LJx.jpg",
+   "section": "uzbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-22T13:33+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Медикам в Узбекистане выделят до 22 млн сумов на покупку жилья",
+   "summary": "Мера по поддержке медицинских работников в республике стартует с будущего года",
+   "url": "https://uz.kursiv.media/2026-12-22/ipoteka-dlya-medikov-v-uzbekistane/",
+   "image": "",
+   "section": "Недвижимость",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-22T13:01+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Ucell открывает собственный центр обработки данных «Первый»",
+   "summary": "Ucell открывает собственный центр обработки данных «Первый» мощностью до 5 МВт, создавая новую технологическую основу для развития компании и цифрового рынка страны. Этот дата-центр уровня Tier III, построенный мобильным оператором в Узбекистане, укрепит инфраструктурные возможности Ucell и обеспечи",
+   "url": "https://uz.kursiv.media/2026-12-22/ucell/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-22T12:54+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Нефтегазовые компании обошли банки по росту акций на РФБ «Тошкент»",
+   "summary": "Фондовый индекс UPI за неделю просел на 2,3%",
+   "url": "https://uz.kursiv.media/2026-12-22/fondovyj-rynok/",
+   "image": "",
+   "section": "Инвестиции",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-22T12:24+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Oʻzbekistonda muomaladagi bank kartalari soni 80 milliontadan oshdi",
+   "summary": "2026-yil 1-dekabr holatiga Oʻzbekistonda muomaladagi bank kartalari soni 80,5 milliontaga yetgan. Bu oʻtgan yilning shu sanasiga nisbatan 13,7 milliontaga koʻp.",
+   "url": "https://kun.uz/news/2026/12/22/ozbekistonda-muomaladagi-bank-kartalari-soni-80-milliontadan-oshdi-65936",
+   "image": "https://storage.kun.uz/source/1/4_kXbVb4qLD036_G5uCMc8bFQstPFvCg.jpg",
+   "section": "iqtisodiyot",
+   "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T11:53+05:00"
   },
   {
    "source": "kun",
    "title": "Ilon Mask va SpaceX bolalarga 2,8 mlrd dollarlik aksiya ulashdi",
-   "summary": "AQShda 9,2 million bolaning investitsiya hisobvaragʻiga SpaceX kompaniyasining ikkitadan aksiyasi oʻtkazildi. Aksiyalardan birini kompaniya, ikkinchisini esa Ilon Mask shaxsan sovgʻa qildi.",
+   "summary": "AQShda 9,2 million bolaning investitsiya hisobvaragʻiga SpaceX kompaniyasining ikkitadan aksiyasi oʻtkazildi. Aksiyalardan birini kompaniya, ikkinchisini esa Ilon…",
    "url": "https://kun.uz/news/2026/12/22/ilon-mask-va-spacex-bolalarga-28-mlrd-dollarlik-aktsiya-ulashdi-65921",
    "image": "https://storage.kun.uz/source/1/FklJgbb5vBDlcqrmT6e_Lr9QAdN7NgLd.jpg",
-   "section": "Jahon",
+   "section": "jahon",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-22T11:40+05:00"
@@ -44,10 +407,10 @@
   {
    "source": "daryo",
    "title": "Maktab va oliygohlar yopildi: bundan qancha gaz va svet tejaladi?",
-   "summary": "Oʻzbekistonda energetik inqiroz fonida 10 minglab taʼlim muassasalari faoliyati bir oyga toʻxtatildi. Bu davrda yirik hajmdagi energoresurslar tejab qolinishi kutilmoqda.",
+   "summary": "Oʻzbekistonda energetik inqiroz fonida 10 minglab taʼlim muassasalari faoliyati bir oyga toʻxtatildi. Bu davrda yirik hajmdagi energoresurslar tejab qolinishi…",
    "url": "https://daryo.uz/2026/12/22/maktab-va-oliygohlar-yopildi-bundan-qancha-gaz-va-svet-tejaladi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/22/8c4de7b003a0f6a6c66d25c58abfc09d8856a935f7292999fedaa4410f84d292.webp",
-   "section": "O‘zbekiston",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T11:31+05:00"
@@ -66,24 +429,13 @@
   {
    "source": "kun",
    "title": "«Oʻzbekneftgaz»ga byudjetdan 363 mlrd soʻm foizsiz ssuda berildi",
-   "summary": "«Oʻzbekneftgaz»ga 363 mlrd soʻm miqdorida foizsiz byudjet ssudasi ajratiladi. Tegishli bitim 16-dekabr kuni Iqtisodiyot va moliya vazirligi hamda kompaniya oʻrtasida imzolangan. Pul mablagʻlarining qanday maqsadda ishlatilishi va qachon qaytarilishiga aniqlik kiritilmagan.",
+   "summary": "«Oʻzbekneftgaz»ga 363 mlrd soʻm miqdorida foizsiz byudjet ssudasi ajratiladi. Tegishli bitim 16-dekabr kuni Iqtisodiyot va moliya vazirligi hamda kompaniya…",
    "url": "https://kun.uz/news/2026/12/22/ozbekneftgazga-byudjetdan-363-mlrd-som-foizsiz-ssuda-berildi-65917",
    "image": "https://storage.kun.uz/source/1/C1uMVKCsbJyy4Oudtxa_IiVqek2KdLDf.jpg",
-   "section": "Iqtisodiyot",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T11:11+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Shaffof yogʻochdan elektr toʻplaydigan betongacha - hayotimizni oʻzgartirishi mumkin boʻlgan 8 ta material",
-   "summary": "Kelajakda derazalarga shisha oʻrniga shaffof yogʻoch oʻrnatilishi, uy poydevori elektr energiyasini toʻplashi, choʻl havosidan esa suv olinishi mumkin. Olimlar bu kabi imkoniyatlarni taqdim etadigan yangi materiallarni ishlab chiqmoqda.",
-   "url": "https://kun.uz/news/2026/12/22/shaffof-yogochdan-elektr-toplaydigan-betongacha-hayotimizni-ozgartirishi-mumkin-bolgan-8-ta-material-65907",
-   "image": "https://storage.kun.uz/source/1/rBPU8KZ3e8TFJfB_OmC1hmnn25UMk7xw.jpg",
-   "section": "Fan-texnologiya",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-22T11:00+05:00"
   },
   {
    "source": "kursiv",
@@ -102,21 +454,10 @@
    "summary": "Hadyaning umumiy qiymati 20 milliard dollardan oshishi mumkin. SpaceX aksiyalari bolalarga Trump Accounts dasturi orqali taqdim etiladi.",
    "url": "https://daryo.uz/2026/12/22/tarixdagi-eng-yaxshi-vaqtda-tugilgansiz-ilon-mask-bolalarga-spacex-aksiyalarini-hadya-qilishni-boshladi/",
    "image": "https://gocdn.daryo.uz/og/2026/12/22/c0a338ef1889461e4629531935afc6a4e027a1f2aba92791807434fb3411b5a9.webp",
-   "section": "Dunyo",
+   "section": "dunyo",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-22T10:56+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Samarqandda kadastr xodimi 3 ming dollar olayotganda ushlandi",
-   "summary": "Davlat kadastrlari palatasi Samarqand viloyati boshqarmasi bosh mutaxassisi kadastr hujjatlarini rasmiylashtirib berish evaziga 3 ming AQSh dollari olayotgan vaqtda ashyoviy dalillar bilan ushlandi.",
-   "url": "https://kun.uz/news/2026/12/22/samarqandda-kadastr-xodimi-3-ming-dollar-olayotganda-ushlandi-65902",
-   "image": "https://storage.kun.uz/source/1/vN8SYhm5QkpGmOd7PRzFdU1AKbE999lO.jpg",
-   "section": "Jamiyat",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-22T10:10+05:00"
   },
   {
    "source": "daryo",
@@ -124,7 +465,7 @@
    "summary": "“Toj kiydirish” marosimi videokonferensiya orqali o‘tkazildi. Bolgariya va Serbiyadagi kriminal avtoritetlar uni “qonundagi o‘g‘ri” deb tan olishni yoqlagan.",
    "url": "https://daryo.uz/2026/12/22/turkiyada-axtam-samarkandskiyga-qonundagi-ogri-maqomi-berildi/",
    "image": "https://gocdn.daryo.uz/large/uploads/24/246c46d7b5192458d51c6c04f4232661b3c563c308bf5a1e75eb5f6ae8c2d540.webp",
-   "section": "Dunyo",
+   "section": "dunyo",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-22T10:05+05:00"
@@ -163,17 +504,6 @@
    "published": "2026-12-22T08:10+05:00"
   },
   {
-   "source": "daryo",
-   "title": "Sobiq plastik jarroh Italiyaning eng boy odamiga aylandi",
-   "summary": "Jankarlo Devazini ikki yillik faoliyatidan so‘ng tibbiyotni tark etgan va keyinchalik kriptovalyuta bilan shug‘ullana boshlagan. Hozirda uning boyligi 89 milliard dollarga baholanmoqda.",
-   "url": "https://daryo.uz/2026/12/22/sobiq-plastik-jarroh-italiyaning-eng-boy-odamiga-aylandi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/21/f159ce8a35910d7da8fcb4b59d976b763f33ea2dc49e18a64b80842f13a39b70.webp",
-   "section": "Dunyo",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-22T08:00+05:00"
-  },
-  {
    "source": "kun",
    "title": "Grenlandiya bosh vazirining oʻgʻirlab ketilishiga tayyorgarlik koʻrilgan",
    "summary": "AQShning Venesueladagi harbiy operatsiyasi Grenlandiya hukumatini jiddiy xavotirga solgan. Vashington bilan munosabatlar keskinlashgan paytda avtonomiya hukumati…",
@@ -183,17 +513,6 @@
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-22T07:50+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "“O‘zbekkonsert” Farg‘ona bo‘limining Mustaqillik bayrami uchun 550 mln so‘mlik salyut xaridi natijalari bekor qilindi",
-   "summary": "Korrupsiyaga qarshi kurashish agentligi xaridda qonunbuzilishlar aniqladi. Tanlov hujjatlariga ko‘ra, g‘olib boshlang‘ich narxni 640 ming so‘mga, ikkinchi ishtirokchi esa bor-yo‘g‘i 1600 so‘mga tushirgan.",
-   "url": "https://daryo.uz/2026/12/21/ozbekkonsert-fargona-bolimining-mustaqillik-bayrami-uchun-550-mln-somlik-salyut-xaridi-natijalari-bekor-qilindi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/21/04ac6db6b39a2b0b0cc946f2648b950a3bc05fc92e22a18bfdc0cbf2effb30f3.webp",
-   "section": "O‘zbekiston",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-21T23:25+05:00"
   },
   {
    "source": "kun",
@@ -209,10 +528,10 @@
   {
    "source": "daryo",
    "title": "Yevropa mudofaa kompaniyalari Rossiya tahdidi sabab xavfsizlik choralarini kuchaytirdi",
-   "summary": "Kompaniyalar rahbarlari uchun qo‘shimcha qo‘riqchilar yollangan. Serbiyadagi mudofaa zavodida yuz bergan portlashlardan so‘ng boshqa korxonalarga nisbatan ham xavotir ortgan.",
+   "summary": "Kompaniyalar rahbarlari uchun qo‘shimcha qo‘riqchilar yollangan. Serbiyadagi mudofaa zavodida yuz bergan portlashlardan so‘ng boshqa korxonalarga nisbatan ham…",
    "url": "https://daryo.uz/2026/12/21/yevropa-mudofaa-kompaniyalari-rossiya-tahdidi-sabab-xavfsizlik-choralarini-kuchaytirdi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/21/89a987b79a19710952cda88263bc48ee6008920cbe0da59f193bd7701838ed53.webp",
-   "section": "Dunyo",
+   "section": "dunyo",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-21T22:25+05:00"
@@ -241,17 +560,6 @@
   },
   {
    "source": "daryo",
-   "title": "O‘zbekistonda yil boshidan buyon 4 milliard so‘mlik noqonuniy pirotexnika vositalari olib qo‘yildi",
-   "summary": "Bojxona organlari tomonidan 14,6 million donaga yaqin pirotexnika vositasining noqonuniy muomalasiga chek qo‘yilgan. Aniqlangan holatlarning 54 foizi Andijon…",
-   "url": "https://daryo.uz/2026/12/21/ozbekistonda-yil-boshidan-buyon-4-milliard-somlik-noqonuniy-pirotexnika-vositalari-olib-qoyildi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/21/8e24cbe8f1c2fa05d01c418075314270e8a26f518b91a546dc88f07087da3630.webp",
-   "section": "uzbekistan",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-21T20:10+05:00"
-  },
-  {
-   "source": "daryo",
    "title": "Milliarderga aylangan norvegiyalik baliqchi bitta sarmoya tufayli 4,2 mlrd dollar yo‘qotdi",
    "summary": "Bir vaqtlar baliq ovlash kemasida ishlagan tadbirkor sun’iy intellekt startapiga sarmoya kiritib, boyligini ikki baravardan ko‘proqqa oshirgan. Biroq startap…",
    "url": "https://daryo.uz/2026/12/21/milliarderga-aylangan-norvegiyalik-baliqchi-bitta-sarmoya-tufayli-4-2-mlrd-dollar-yoqotdi/",
@@ -260,17 +568,6 @@
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-21T18:44+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "O‘zbekiston Janubiy Koreyadan yana 8 ta elektropoyezd xarid qilishni rejalashtirmoqda",
-   "summary": "Avval buyurtma qilingan 6 ta elektropoyezdning 4 tasi O‘zbekistonga yetkazib berilgan. Qolgan 2 tasini kelgusi ikki oy davomida olib kelish rejalashtirilgan.",
-   "url": "https://daryo.uz/2026/12/21/ozbekiston-janubiy-koreyadan-yana-8-ta-elektropoyezd-xarid-qilishni-rejalashtirmoqda/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/21/f5ba39fe50f86306331ea470c4a177160e84b66928888fa4b371de9d8dd19012.webp",
-   "section": "uzbekistan",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-21T18:33+05:00"
   },
   {
    "source": "kun",
@@ -471,17 +768,6 @@
    "published": "2026-12-21T10:39+05:00"
   },
   {
-   "source": "kun",
-   "title": "AQSh Xitoyga ilgʻor chiplar eksportini yanada cheklamoqchi",
-   "summary": "AQSh Senati Xitoy va boshqa xorijiy davlatlarning Amerikaning ilgʻor sunʼiy intellekt texnologiyalaridan foydalanish imkoniyatlarini cheklashga qaratilgan uchta qonun…",
-   "url": "https://kun.uz/news/2026/12/21/aqsh-xitoyga-ilgor-chiplar-eksportini-yanada-cheklamoqchi-65715",
-   "image": "https://storage.kun.uz/source/1/c0dEgrMetzggZF7MQ0XfVOnJKHwE0JAU.webp",
-   "section": "jahon",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-21T08:50+05:00"
-  },
-  {
    "source": "daryo",
    "title": "Hakerlar Fransiya bankidan 220 mln yevro o‘g‘irladi",
    "summary": "O‘g‘irlangan mablag‘lar Yevropaning boshqa banklaridagi hisobvaraqlarga o‘tkazilib, kriptovalyutaga aylantirilgan. To‘qqiz kishiga ayblovlar qo‘yildi.",
@@ -491,28 +777,6 @@
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-21T08:40+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Kanada Ukrainaga 3,15 mlrd dollar ajratadi",
-   "summary": "Kanada 2027-yilda Ukraina byudjetini qoʻllab-quvvatlash uchun qariyb 3,15 milliard dollar ajratadi. Kiyev, shuningdek, Yevropa Ittifoqidan mudofaa va byudjet…",
-   "url": "https://kun.uz/news/2026/12/21/kanada-ukrainaga-315-mlrd-dollar-ajratadi-65707",
-   "image": "https://storage.kun.uz/source/1/2Si42FW7ZBvkLcToD6r7GlRD7UE0z5o7.webp",
-   "section": "jahon",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-21T08:10+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Hakerlar Fransiya bankidan 220 mln yevro oʻgʻirladi",
-   "summary": "Fransiyaning Crédit Mutuel Arkéa bankiga uyushtirilgan kiberhujum oqibatida 220 million yevro oʻgʻirlangan. Hakerlar talon-toroj qilingan mablagʻlarni Yevropadagi…",
-   "url": "https://kun.uz/news/2026/12/21/hakerlar-frantsiya-bankidan-220-mln-evro-ogirladi-65703",
-   "image": "https://storage.kun.uz/source/1/LO5HQxal1756MGwQ5NoPqeVT3Bx5B3-4.webp",
-   "section": "jahon",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-21T07:50+05:00"
   }
  ]
 }
