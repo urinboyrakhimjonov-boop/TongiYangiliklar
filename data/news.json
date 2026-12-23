@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:59+05:00",
+ "generated": "2026-12-23T12:02+05:00",
  "days": [
   "2026-12-22",
   "2026-12-23"
@@ -20,12 +20,177 @@
  },
  "items": [
   {
+   "source": "daryo",
+   "title": "Netanyahu bosh vazirlikdan ketish oldi Eronga zarba berishni buyurgan — OAV",
+   "summary": "Isroil sobiq bosh vazirini na AQSH, na harbiylar qo‘llab-quvvatlagan. Netanyahuning buyrug‘i “o‘zini qutqarish va yangi hukumat tuzilishiga yo‘l qo‘ymaslik” sifatida baholanmoqda.",
+   "url": "https://daryo.uz/2026/12/23/netanyahu-bosh-vazirlikdan-ketish-oldi-eronga-zarba-berishni-buyurgan-oav/",
+   "image": "https://gocdn.daryo.uz/og/2026/12/23/5b70b0a6c830a6fd6542939f74f90929928c208a0d8359ae6c0ab3571a375dfc.webp",
+   "section": "Dunyo",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-23T11:26+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Oʻzbekistonda Yangi yil aksiya va chegirmalarini o‘tkazuvchi sotuvchilar ogohlantirildi",
+   "summary": "Raqobat qoʻmitasi yolgʻon chegirma yoki aksiyalar ham kuzatilayotgani sabab tadbirkorlarni chakana savdo qoidalariga qatʼiy rioya etishga chaqirdi.",
+   "url": "https://daryo.uz/2026/12/23/ozbekistonda-yangi-yil-aksiya-va-chegirmalarini-otkazuvchi-sotuvchilar-ogohlantirildi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/23/6d69b3ffd37e78e0a7ae925d028ff9bcc7c8b7ad545d18fd1ce946714a3b51c6.webp",
+   "section": "O‘zbekiston",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-23T11:10+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Курс доллара в банках Узбекистана сегодня, 23 декабря: где выгоднее купить и продать",
+   "summary": "Актуальные курсы и калькулятор доллара к суму",
+   "url": "https://uz.kursiv.media/2026-12-23/kurs-dollara-uzbekistan/",
+   "image": "",
+   "section": "Банки и финансы",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-23T11:09+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Toshkentda yoʻlni kengaytirmasdan oʻtkazuvchanlikni 30 foizgacha oshirishga erishildi",
+   "summary": "Toshkent shahrining Bobur koʻchasida yoʻlni kengaytirmasdan transport oʻtkazuvchanligini 30 foizgacha oshirishga qaratilgan yechim joriy etildi. Mavjud harakat tasmalarini qayta taqsimlash orqali chapga buriluvchi avtomobillar uchun alohida tasmalar tashkil etildi.",
+   "url": "https://kun.uz/news/2026/12/23/toshkentda-yolni-kengaytirmasdan-otkazuvchanlikni-30-foizgacha-oshirishga-erishildi-66062",
+   "image": "https://storage.kun.uz/source/1/-mK7Z2llhry9IdBdp738mOms8zK_b2xO.jpg",
+   "section": "Jamiyat",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-23T10:35+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Taksichilar va kuryerlarga benzin va propan xaridi uchun toʻlagan QQS qaytarib beriladi",
+   "summary": "Oʻzbekistonda rasmiy faoliyat yuritayotgan taksichilar va kurerlarga benzin va propan xaridi vaqtida toʻlangan qoʻshilgan qiymat soligʻi summalari qaytarib beriladi. Bu boradagi vaqtinchalik tartib 23-dekabrdan boshlab, kelasi yil 1-maygacha amal qiladi.",
+   "url": "https://kun.uz/news/2026/12/23/taksichilar-va-kurerlarga-benzin-va-propan-xarajatining-12-foizi-qaytarib-beriladi-66076",
+   "image": "https://storage.kun.uz/source/1/QzGwBo3BkinD3TcVvEzrOuGBUnmg29f7.jpg",
+   "section": "Iqtisodiyot",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-23T10:19+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Мошенники похитили с карт узбекистанцев 33,1 млрд сумов в ноябре — ЦБ",
+   "summary": "Всего за прошлый месяц жители республики оставили на платформе Cardblock более 5,1 тыс. жалоб",
+   "url": "https://uz.kursiv.media/2026-12-23/moshenniki-v-uzbekistane/",
+   "image": "",
+   "section": "Банки и финансы",
+   "topic": "finance",
+   "lang": "ru",
+   "published": "2026-12-23T10:19+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Yevropa Ittifoqi taqiq arafasida Rossiyadan gaz xaridini keskin oshirdi",
+   "summary": "Yevropa Ittifoqi Rossiyadan suyultirilgan tabiiy gaz importiga qoʻyiladigan taqiq kuchga kirishi arafasida ushbu yonilgʻi xaridini keskin oshirdi. Noyabr oyida Rossiyadan suyultirilgan gaz importi oktabr oyiga nisbatan 84 foizga koʻpaydi.",
+   "url": "https://kun.uz/news/2026/12/23/evropa-ittifoqi-taqiq-arafasida-rossiyadan-gaz-xaridini-keskin-oshirdi-66052",
+   "image": "https://storage.kun.uz/source/1/QJzXX9y1-fgli1w0YfzT_GgU6myb4_ZW.webp",
+   "section": "Jahon",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-23T10:05+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekistonda taksichilarga benzin va propan xarajatining 12 foizi qaytarib beriladi",
+   "summary": "2027-yil 1-maygacha ayrim haydovchilarga avtomobillarga yonilgʻi quyish shoxobchalaridan xarid qilingan avtomobil benzini va suyultirilgan gaz boʻyicha toʻlangan qoʻshilgan qiymat soligʻi summasini qaytarib berish tartibi joriy etiladi.",
+   "url": "https://daryo.uz/2026/12/23/ozbekistonda-taksichilarga-benzin-va-propan-xarajatining-12-foizi-qaytarib-beriladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/23/86d64a72c7271da03440048ba0d90df75d5fb166975514df737d66bc4791c3e3.webp",
+   "section": "O‘zbekiston",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-23T10:00+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Prezident va nomli davlat stipendiyalari sovrindorlari roʻyxati eʼlon qilindi",
+   "summary": "2026/27-oʻquv yili uchun bakalavriat bosqichi boʻyicha Prezident va 11 ta nomli davlat stipendiyasi tanlovi gʻoliblari tasdiqlandi.",
+   "url": "https://daryo.uz/2026/12/23/prezident-va-nomli-davlat-stipendiyalari-sovrindorlari-royxati-elon-qilindi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/23/96ff288b416a271e5fdb082511863351b6eb416727caa1fa57591e2aa54673f3.webp",
+   "section": "O‘zbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-23T09:35+05:00"
+  },
+  {
+   "source": "kursiv",
+   "title": "Мирзиёев предложил отказаться от бумажных документов в торговле с ЕАЭС",
+   "summary": "С такой инициативой глава государства выступил на заседании Высшего Евразийского экономического совета",
+   "url": "https://uz.kursiv.media/2026-12-23/mirzieev-i-eaes/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-23T09:30+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "“Vazifamni uddalay olmadim” — prezidentning sobiq maslahatchisi Behzod Normatov",
+   "summary": "U Shavkat Mirziyoyevning yonilgʻi-energetika masalalari boʻyicha maslahatchisi lavozimidan ozod etilganiga munosabat bildirdi⁠.",
+   "url": "https://daryo.uz/2026/12/23/vazifamni-uddalay-olmadim-prezidentning-sobiq-maslahatchisi-behzod-normatov/",
+   "image": "https://gocdn.daryo.uz/og/2026/12/23/1b5d21eb0a34a54437d1706a1558a5e94fd95d485567efbd887b3ca7ddf0a4be.webp",
+   "section": "O‘zbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-23T09:27+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Xalqaro valyuta jamgʻarmasi Ukrainaga yana 1,6 mlrd dollar ajratmoqda",
+   "summary": "Xalqaro valyuta jamgʻarmasi (XVJ) Ukrainaga kengaytirilgan kreditlash dasturi doirasida yana 1,6 mlrd dollar ajratmoqda. Jamgʻarma Rossiyaning Ukrainaga qarshi…",
+   "url": "https://kun.uz/news/2026/12/23/xalqaro-valyuta-jamgarmasi-ukrainaga-yana-16-mlrd-dollar-ajratmoqda-66042",
+   "image": "https://storage.kun.uz/source/1/khtxaM11yZToNrWBWf4tdtDy3kgD2k3l.webp",
+   "section": "jahon",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-23T09:25+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Pashinyan Lukashenkoning “armanlar hech kimga kerak emas” degan gapini eslatdi. Belarus prezidenti uzr so‘radi",
+   "summary": "Armaniston bosh vaziri ayrim hamkasblarining “hurmatsiz bayonotlari” YIga a’zo bo‘lish jarayonini boshlashga ta’sir ko‘rsatganini aytdi.",
+   "url": "https://daryo.uz/2026/12/23/pashinyan-lukashenkoning-armanlar-hech-kimga-kerak-emas-degan-gapini-eslatdi-belarus-prezidenti-uzr-soradi/",
+   "image": "https://gocdn.daryo.uz/og/uploads/19/1983a5e0ea931e7b0d42810f9df71ed3eb54f6dda5fb6b0b83cabb82b2ce9bf0.webp",
+   "section": "Dunyo",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-23T08:58+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Tramp Isroil bilan Eronga yangi hujum ehtimolini muhokama qildi",
+   "summary": "AQSh prezidenti Donald Tramp Isroilning yangi bosh vaziri Gadi Ayzenkot bilan ilk bor yuzma-yuz uchrashdi. Muzokaralarda Eronga qarshi ehtimoliy harbiy harakatlar…",
+   "url": "https://kun.uz/news/2026/12/23/tramp-isroil-bilan-eronga-yangi-hujum-ehtimolini-muhokama-qildi-66031",
+   "image": "https://storage.kun.uz/source/1/mqdlWXuwf0gSmz6kQDKu87sOm4iXhhwp.webp",
+   "section": "jahon",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-23T08:35+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Shavkat Mirziyoyev “Gazprom neft” bilan hamkorlikni kengaytirishni muhokama qildi",
+   "summary": "Prezident Sankt Peterburg shahriga amaliy tashrifi doirasida kompaniya boshqaruvi raisi Aleksandr Dyukovni qabul qildi.",
+   "url": "https://daryo.uz/2026/12/23/shavkat-mirziyoyev-gazprom-neft-bilan-hamkorlikni-kengaytirishni-muhokama-qildi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/23/b3a9ae429b0e36311ffa8c9a055d62fad51d04e4106ac33b3d3f7d8a3e93664e.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-23T08:31+05:00"
+  },
+  {
    "source": "kun",
    "title": "Mashhur respublikachilar saylovdagi gʻalabaga ishonmayapti – OAV",
-   "summary": "Shu kunlarda AQShda respublikachilar partiyasining kelajagi faol muhokama qilinmoqda. Oraliq saylovlardagi qaqshatqich magʻlubiyat partiya obroʻsiga jiddiy taʼsir qilgan. Mahalliy nashrlarning yozishicha, Trampdan keyin partiya nomzodi boʻlishi kutilayotgan eng yorqin ikki siyosatchi Marko Rubio va ",
+   "summary": "Shu kunlarda AQShda respublikachilar partiyasining kelajagi faol muhokama qilinmoqda. Oraliq saylovlardagi qaqshatqich magʻlubiyat partiya obroʻsiga jiddiy taʼsir…",
    "url": "https://kun.uz/news/2026/12/23/mashhur-respublikachilar-saylovdagi-galabaga-ishonmayapti-oav-66026",
    "image": "https://storage.kun.uz/source/1/mbdOx8wT6QUhJ66os6LA8S1-lG7MxI8P.jpg",
-   "section": "Jahon",
+   "section": "jahon",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-23T01:07+05:00"
@@ -88,10 +253,10 @@
   {
    "source": "daryo",
    "title": "Surxondaryoda yana bir hokim yordamchisi mahalla yollanma ishchisiga shilqimlik qilgani uchun 5 sutkaga qamaldi",
-   "summary": "Hokim yordamchisi ayolning qo‘lidan ushlab, oilasidan ajrashganini aytib, bir necha bor shilqimlik qilgani aytilmoqda. Shuningdek, uni mahalla xodimlari oldida haqorat qilgan.",
+   "summary": "Hokim yordamchisi ayolning qo‘lidan ushlab, oilasidan ajrashganini aytib, bir necha bor shilqimlik qilgani aytilmoqda. Shuningdek, uni mahalla xodimlari…",
    "url": "https://daryo.uz/2026/12/22/surxondaryoda-yana-bir-hokim-yordamchisi-mahalla-yollanma-ishchisiga-shilqimlik-qilgani-uchun-5-sutkaga-qamaldi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/22/26f568ba0d1edc2922c3d242d55dbc13dff12da7cd34e122c3a0b66841319c62.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-22T21:25+05:00"
@@ -99,10 +264,10 @@
   {
    "source": "kun",
    "title": "Oʻzini oʻzi band qilgan shaxsga ijtimoiy soliq toʻlash majburiyati yuklatiladi",
-   "summary": "Hozirgi vaqtda, Soliq kodeksining 408-moddasiga muvofiq, oʻzini oʻzi band qilgan fuqarolar mehnat stajini hisoblash uchun yiliga kamida bir bazaviy hisoblash miqdorida (BHM) ijtimoiy soliqni ixtiyoriy ravishda toʻlashi mumkin.",
+   "summary": "Hozirgi vaqtda, Soliq kodeksining 408-moddasiga muvofiq, oʻzini oʻzi band qilgan fuqarolar mehnat stajini hisoblash uchun yiliga kamida bir bazaviy hisoblash…",
    "url": "https://kun.uz/news/2026/12/22/ozini-ozi-band-qilgan-shaxsga-ijtimoiy-soliq-tolash-majburiyati-yuklatiladi-66011",
-   "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
-   "section": "Iqtisodiyot",
+   "image": "https://storage.kun.uz/source/1/gG5cW5H60sDUTm_r_eKeJD14iV0EWbLG.webp",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T21:06+05:00"
@@ -113,7 +278,7 @@
    "summary": "Yanvar–oktyabr oylarida mamlakatga 38,4 million dollarlik mandarin olib kirilgan. Importning eng katta qismi Xitoy hissasiga to‘g‘ri kelgan.",
    "url": "https://daryo.uz/2026/12/22/ozbekistonga-mandarin-importi-10-oyda-40-foizga-oshdi/",
    "image": "https://gocdn.daryo.uz/og/2026/12/22/33c98cc0f04262c835d3efaa6a60dba7b201c6df2fcfa4e143dc3e3b1a58cf31.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T21:00+05:00"
@@ -121,10 +286,10 @@
   {
    "source": "daryo",
    "title": "O‘zbekistonda elektromobil egalariga zaryadlash uchun keshbek berilishi mumkin",
-   "summary": "Energetika vazirligi elektromobillar infratuzilmasini rivojlantirish bo‘yicha alohida strategiya ishlab chiqmoqda. Shuningdek, elektromobil egalariga subsidiya ajratishni nazarda tutuvchi qaror loyihasi tayyorlangan.",
+   "summary": "Energetika vazirligi elektromobillar infratuzilmasini rivojlantirish bo‘yicha alohida strategiya ishlab chiqmoqda. Shuningdek, elektromobil egalariga…",
    "url": "https://daryo.uz/2026/12/22/ozbekistonda-elektromobil-egalariga-zaryadlash-uchun-keshbek-berilishi-mumkin/",
    "image": "https://gocdn.daryo.uz/large/2026/12/22/1e94a4f8e2694b7d9a0deeb58499bab3677ab301945feb9d540bd75a34fed578.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T20:11+05:00"
@@ -132,10 +297,10 @@
   {
    "source": "daryo",
    "title": "Elektr uzilishlarini tezkor bartaraf etish uchun hududlarda 1200 ta avariya brigadasi navbatchilikka qo‘yildi",
-   "summary": "Kuz-qish mavsumiga tayyorgarlik doirasida 7,7 ming kilometr elektr tarmog‘i va 2 mingdan ortiq transformator yangilangan. Hududlardagi elektr tarmoqlari va transformator punktlari doimiy nazoratdan o‘tkazilmoqda.",
+   "summary": "Kuz-qish mavsumiga tayyorgarlik doirasida 7,7 ming kilometr elektr tarmog‘i va 2 mingdan ortiq transformator yangilangan. Hududlardagi elektr tarmoqlari va…",
    "url": "https://daryo.uz/2026/12/22/ozbekistonda-6-6-mingdan-ortiq-xodimdan-iborat-1200-ta-avariya-brigadasi-uzluksiz-navbatchilik-qilmoqda/",
    "image": "https://gocdn.daryo.uz/og/2026/12/22/e5ae28cbcbab02c7b2122e55d6b52d947021585622c77b9a920d5eaf66095f86.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T19:56+05:00"
@@ -154,10 +319,10 @@
   {
    "source": "daryo",
    "title": "Oshadigan soliqlar, 11 mlrd dollargacha qarz olish limiti: Senat 2027-yilgi byudjet qonunini ma’qulladi",
-   "summary": "O‘zbekiston kelasi yilda byudjet taqchilligini yopishga 85 trln so‘mgacha, investitsiya loyihalariga 4 mlrd dollar qarz olmoqchi. Yer qa’ridan foydalanish solig‘ining oshirilishi esa yoqilg‘i-energetika narxlariga ta’sir qilishi ehtimoli bor.",
+   "summary": "O‘zbekiston kelasi yilda byudjet taqchilligini yopishga 85 trln so‘mgacha, investitsiya loyihalariga 4 mlrd dollar qarz olmoqchi. Yer qa’ridan foydalanish…",
    "url": "https://daryo.uz/2026/12/22/oshadigan-soliqlar-11-mlrd-dollargacha-qarz-olish-limiti-senat-2027-yilgi-byudjet-qonunini-maqulladi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/22/4415366d482d0ee04612ef84c7d7c9356774a69e69110ae9c87be5b21c700b53.webp",
-   "section": "O‘zbekiston",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T19:23+05:00"
@@ -165,10 +330,10 @@
   {
    "source": "kun",
    "title": "2027-yildagi byudjet daromadlari prognozida oltin narxi 3050 dollardan hisoblandi - Jamshid Qoʻchqorov",
-   "summary": "Kelayotgan yilda oltin qazib olish hajmi oshishi kutilayotganiga qaramay, qimmatbaho metall sotishdan davlat byudjetiga tushumlar 39 foizga qisqargan. Bosh vazir oʻrinbosari Jamshid Qoʻchqorovning tushuntirishicha, bunga oltin narxini prognozlarda amaldagi bozor qiymatidan ancha past - 3050 dollarda",
+   "summary": "Kelayotgan yilda oltin qazib olish hajmi oshishi kutilayotganiga qaramay, qimmatbaho metall sotishdan davlat byudjetiga tushumlar 39 foizga qisqargan. Bosh vazir…",
    "url": "https://kun.uz/news/2026/12/22/2027-yildagi-byudjet-daromadlari-prognozida-oltin-narxi-3050-dollardan-hisoblandi-jamshid-qochqorov-65996",
    "image": "https://storage.kun.uz/source/1/DBw4iKdwHjeiHNNKUkEyKMM0mO6CdddG.jpg",
-   "section": "Iqtisodiyot",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T19:22+05:00"
@@ -185,37 +350,15 @@
    "published": "2026-12-22T19:18+05:00"
   },
   {
-   "source": "kun",
-   "title": "Tabibning oʻzi bemor: IIB va bojxona shaxsga doir maʼlumotlarni tarqatmoqda",
-   "summary": "Bugun tunda Namangan shahrida nechta ichki ishlar xodimi xizmatga jalb qilingani va ularning joylashuv lokatsiyasini bilasizmi? Aslida xavfsizlikni taʼminlashga qaratilgan bu maʼlumot yovuz maqsadli kimsalar qoʻlida qanchalik jiddiy xavfga aylanishini-chi? Bojxona hamda ichki ishlar xodimlari shaxsg",
-   "url": "https://kun.uz/news/2026/12/22/tabibning-ozi-bemor-iib-va-bojxona-shaxsga-doir-malumotlarni-tarqatmoqda-65991",
-   "image": "https://storage.kun.uz/source/1/WoQtMgnMg-J30pxhNtje8Efw355j0l5t.jpg",
-   "section": "Jamiyat",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-22T19:13+05:00"
-  },
-  {
    "source": "daryo",
    "title": "O‘zbekistonda farzandli bo‘lgan otalarga ish haqi saqlanadigan 5 kunlik ta’til beriladi",
-   "summary": "Shuningdek, mehnat sohasida tazyiq va zo‘ravonlikdan jabrlangan xodimlarga 10 kunlik haq to‘lanadigan ta’til berish, ishga qabul qilishda esa buyruq chiqarish talabini bekor qilish nazarda tutilgan.",
+   "summary": "Shuningdek, mehnat sohasida tazyiq va zo‘ravonlikdan jabrlangan xodimlarga 10 kunlik haq to‘lanadigan ta’til berish, ishga qabul qilishda esa buyruq chiqarish…",
    "url": "https://daryo.uz/2026/12/22/ozbekistonda-farzandli-bolgan-otalarga-ish-haqi-saqlanadigan-5-kunlik-tatil-beriladi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/22/070abadcd77f528588dffc0ba36cb8e8ff68c5a34bdf485c282111cdc2f76db0.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-22T19:10+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "O‘zbekistonda tibbiyot startaplariga 200 mln so‘mgacha mablag‘ ajratiladi",
-   "summary": "2027-yildan har yili 10 ta istiqbolli tibbiyot startapi tanlov asosida saralanib, davlat tibbiyot muassasalarida tajriba-sinovdan o‘tkaziladi.",
-   "url": "https://daryo.uz/2026/12/22/ozbekistonda-tibbiyot-startaplariga-200-mln-somgacha-mablag-ajratiladi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/22/daef0495487551947f43ab0c5872dadc996abac836381d157e244b4235d0534e.webp",
-   "section": "uzbekistan",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-22T18:33+05:00"
   },
   {
    "source": "kursiv",
@@ -262,28 +405,6 @@
    "published": "2026-12-22T17:43+05:00"
   },
   {
-   "source": "daryo",
-   "title": "O‘zbekistonda dollar kursi ketma-ket beshinchi kun pasaydi",
-   "summary": "Markaziy bank xorijiy valyutalarning o‘zbek so‘miga nisbatan 23-dekabrda amalda bo‘ladigan qiymatini e’lon qildi.",
-   "url": "https://daryo.uz/2026/12/22/ozbekistonda-dollar-kursi-ketma-ket-beshinchi-kun-pasaydi-2/",
-   "image": "https://gocdn.daryo.uz/large/2026/10/08/095b185ce3e6ce6c74a86987c80088b162eeef15b464f6377dd7394b912d5a48.webp",
-   "section": "uzbekistan",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-22T17:37+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Senat shaxsning tasvirga bo‘lgan huquqlarini himoya qilishga oid qonunni rad etdi",
-   "summary": "Senatorlar qonunning ayrim normalarida huquqiy noaniqliklar mavjudligini qayd etdi. Hujjat qayta ko‘rib chiqish uchun Qonunchilik palatasiga yuboriladi.",
-   "url": "https://daryo.uz/2026/12/22/senat-shaxsning-tasvirga-bolgan-huquqlarini-himoya-qilishga-oid-qonunni-rad-etdi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/22/f79619d9231c067f99ea0e0a8e6a688494d73e15dc894e009c3dfa895c575e9c.webp",
-   "section": "uzbekistan",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-22T17:34+05:00"
-  },
-  {
    "source": "kursiv",
    "title": "Курс доллара в Узбекистане на 23 декабря упал до 12 058 сумов",
    "summary": "Курс российского рубля вырос на 0,69 сума, до 146,08 сума.",
@@ -315,17 +436,6 @@
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-22T17:28+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "O‘zbekiston yoqilg‘i bozorida narxlar oshirilishiga qarshi nazorat kuchaytirildi",
-   "summary": "Raqobat qo‘mitasi ichki bozorda yoqilgʻi mahsulotlarini realizatsiya qiluvchi xoʻjalik yurituvchi subyektlarni oʻzaro til biriktirgan holda narxlarni…",
-   "url": "https://daryo.uz/2026/12/22/ozbekiston-yoqilgi-bozorida-narxlar-oshirilishiga-qarshi-nazorat-kuchaytirildi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/22/4de5c3dc2aa4cf41fc1e49c161118c424882fa9cab007469e9c08dc40361544f.webp",
-   "section": "uzbekistan",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-22T16:40+05:00"
   },
   {
    "source": "kun",
@@ -504,17 +614,6 @@
    "published": "2026-12-22T11:31+05:00"
   },
   {
-   "source": "kursiv",
-   "title": "Курс доллара в банках Узбекистана сегодня, 22 декабря: где выгоднее купить и продать",
-   "summary": "Актуальные курсы и калькулятор доллара к суму",
-   "url": "https://uz.kursiv.media/2026-12-22/kurs-dollara-uzbekistan/",
-   "image": "",
-   "section": "Банки и финансы",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-22T11:19+05:00"
-  },
-  {
    "source": "kun",
    "title": "«Oʻzbekneftgaz»ga byudjetdan 363 mlrd soʻm foizsiz ssuda berildi",
    "summary": "«Oʻzbekneftgaz»ga 363 mlrd soʻm miqdorida foizsiz byudjet ssudasi ajratiladi. Tegishli bitim 16-dekabr kuni Iqtisodiyot va moliya vazirligi hamda kompaniya…",
@@ -590,17 +689,6 @@
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-22T08:10+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Grenlandiya bosh vazirining oʻgʻirlab ketilishiga tayyorgarlik koʻrilgan",
-   "summary": "AQShning Venesueladagi harbiy operatsiyasi Grenlandiya hukumatini jiddiy xavotirga solgan. Vashington bilan munosabatlar keskinlashgan paytda avtonomiya hukumati…",
-   "url": "https://kun.uz/news/2026/12/22/grenlandiya-bosh-vazirining-ogirlab-ketilishiga-tayyorgarlik-korilgan-65859",
-   "image": "https://storage.kun.uz/source/1/jgkpfF106CWWp8oBrTOD-OJGPsi8e83p.webp",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-22T07:50+05:00"
   }
  ]
 }
