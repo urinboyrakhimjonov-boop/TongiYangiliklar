@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:52+05:00",
+ "generated": "2026-12-26T11:57+05:00",
  "days": [
   "2026-12-25",
   "2026-12-26"
@@ -20,6 +20,61 @@
  },
  "items": [
   {
+   "source": "kursiv",
+   "title": "Импорт бензина в Узбекистан в декабре вырос более чем в четыре раза",
+   "summary": "С 1 по 22 декабря республика ввезла 40 тыс. тонн бензина",
+   "url": "https://uz.kursiv.media/2026-12-26/import-benzina-v-uzbekistan-v-dekabre-vyros-bolee-chem-v-chetyre-raza/",
+   "image": "",
+   "section": "Новости",
+   "topic": "economy",
+   "lang": "ru",
+   "published": "2026-12-26T10:30+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekistonda xalqaro korrupsiyaga oid jinoyatlarni sodir etgan shaxslarning maxsus elektron reyestri yuritiladi",
+   "summary": "Reyestrga kiritilgan shaxslarga davlat xaridlarida qatnashish, siyosiy partiyalarga a’zo bo‘lish va ommaviy axborot vositalarida faol jamoatchilik vakili sifatida chiqish taqiqlanadi. Belgilangan cheklovlarni buzganlik uchun jinoiy javobgarlik joriy etildi.",
+   "url": "https://daryo.uz/2026/12/26/ozbekistonda-xalqaro-korrupsiyaga-oid-jinoyatlarni-sodir-etgan-shaxslarning-maxsus-elektron-reyestri-yuritiladi/",
+   "image": "https://gocdn.daryo.uz/og/2026/12/26/df036ce80aadf97946ef9b7bf7d1a9128fc5b97a9b79e62f137d0469956ce537.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-26T10:04+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Rossiya senatorlari atigi uch soatda 87 ta qonunni maʼqulladi",
+   "summary": "Rossiya Federatsiya Kengashi 2026-yilning soʻnggi majlisida uch soat ichida 87 ta federal qonunni maʼqulladi. Ular orasida pensiya jamgʻarmalari, oliy taʼlim muassasalarini litsenziyalash, qurilish kompaniyalariga solinadigan jarimalar va internetni cheklashga oid qonunlar ham bor.",
+   "url": "https://kun.uz/news/2026/12/26/rossiya-senatorlari-atigi-uch-soatda-87-ta-qonunni-maqulladi-66598",
+   "image": "https://storage.kun.uz/source/1/CzrtHxdKVPLP5CSq-zzehODi6nNvLey7.webp",
+   "section": "Jahon",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-26T10:00+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Oʻzbekiston aholisi banklarga 23 mlrd dollar sotdi",
+   "summary": "Oʻzbekistonda 2026-yilning yanvar–noyabr oylarida chet el valyutasiga boʻlgan jami talab 64,9 mlrd dollarga yetdi. Aholi esa ushbu davrda tijorat banklariga sotib olganidan 9,1 mlrd dollar koʻp valyuta sotdi.",
+   "url": "https://kun.uz/news/2026/12/26/ozbekiston-aholisi-banklarga-23-mlrd-dollar-sotdi-66592",
+   "image": "https://storage.kun.uz/source/1/LgKHifjUruyEQc5gtaQYfa0rvb9IxY92.webp",
+   "section": "Moliya",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-26T09:30+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekistonda sovitilgan go‘sht importi uchun 2,5 ming so‘mlik subsidiya olish tartibi belgilandi",
+   "summary": "Subsidiya 2026-yil 1-oktyabrdan 2027-yil 1-iyungacha sovitilgan mol yoki qo‘y go‘shtini import qilgan tadbirkorlarga Agroportal orqali uch ish kunida beriladi. Go‘shtni samolyotda olib kelish xarajatlarini qoplash muddati esa 2027-yil iyungacha uzaytirilib, kilogrammiga chegara 1,2 dollarga oshirild",
+   "url": "https://daryo.uz/2026/12/26/ozbekistonda-import-qilingan-har-bir-kilo-sovitilgan-mol-va-qoy-goshti-uchun-2-5-ming-som-subsidiya-ajratiladi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/26/015fda9a31a8846d6fb5643c02ca551e07d7a5898a986e816976c71ce2bdcc95.webp",
+   "section": "O‘zbekiston",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-26T09:22+05:00"
+  },
+  {
    "source": "daryo",
    "title": "O‘zbekistonda farmatsevtika mahsulotlari ishlab chiqarish hajmi 10 oyda 24,4 foizga oshdi",
    "summary": "Mamlakatda yanvar–oktyabr oylarida 5,6 trillion so‘mlik farmatsevtika mahsulotlari ishlab chiqarilgan. Ushbu hajmning yarmidan ortig‘i Toshkent shahri hissasiga to‘g‘ri kelgan.",
@@ -33,10 +88,10 @@
   {
    "source": "kun",
    "title": "G20: Oʻzbekiston AQSh bilan qanday kelishuvlarga erishdi?",
-   "summary": "Oʻzbekiston AQSh bilan atom energetikasi kelishuvini qabul qildi. Endi Toshkent Amerika bilan ushbu sohada hamkorlik qiladi. Oʻzbekiston prezidentining “Katta yigirmatalik” sammiti uchun Mayamiga tashrifi doirasida tomonlar hujjatni qabul qildi. AQSh Davlat departamenti ham buni tasdiqlarkan, Markaz",
+   "summary": "Oʻzbekiston AQSh bilan atom energetikasi kelishuvini qabul qildi. Endi Toshkent Amerika bilan ushbu sohada hamkorlik qiladi. Oʻzbekiston prezidentining “Katta…",
    "url": "https://kun.uz/news/2026/12/25/g20-ozbekiston-aqsh-bilan-qanday-kelishuvlarga-erishdi-66582",
    "image": "https://storage.kun.uz/source/1/OqdyeY5PlVOWw6ETUx63h5yQLYHrx10Z.png",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-25T22:39+05:00"
@@ -58,7 +113,7 @@
    "summary": "Bitkoin qiymatining pasayishi uning oilasiga qimmatga tushgani taʼkidlanmoqda.",
    "url": "https://kun.uz/news/2026/12/25/tramp-2026-yilda-bir-milliard-dollardan-ortiq-mablag-yoqotdi-66580",
    "image": "https://storage.kun.uz/source/1/xU3RY9dEpP3tMr9a_Fk1aw6DcuI6Tl-y.jpg",
-   "section": "Jahon",
+   "section": "jahon",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-25T22:30+05:00"
@@ -88,10 +143,10 @@
   {
    "source": "kun",
    "title": "Saida Mirziyoyeva Eron tashqi ishlar vaziri bilan uchrashdi",
-   "summary": "Oʻzbekiston va Eron oʻrtasidagi madaniy aloqalarni kengaytirish masalasi Saida Mirziyoyevaning Eron tashqi ishlar vaziri Sayid Abbos Aroqchi bilan uchrashuvida alohida muhokama qilindi.",
+   "summary": "Oʻzbekiston va Eron oʻrtasidagi madaniy aloqalarni kengaytirish masalasi Saida Mirziyoyevaning Eron tashqi ishlar vaziri Sayid Abbos Aroqchi bilan uchrashuvida alohida…",
    "url": "https://kun.uz/news/2026/12/25/saida-mirziyoeva-eron-tashqi-ishlar-vaziri-bilan-uchrashdi-66578",
    "image": "https://storage.kun.uz/source/1/G3E3wak25u11F-80nNU5Y4UjEfuXEDyC.jpg",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-25T21:44+05:00"
@@ -99,10 +154,10 @@
   {
    "source": "kun",
    "title": "Dekabr va yanvar oylarida toʻrt davlatdan benzin import qilinadi",
-   "summary": "Oʻzbekiston dekabr va yanvar oylarida Qozogʻiston, Xitoy, Ozarbayjon va Turkmanistondan jami 25 ming tonnagacha benzin import qilishni rejalashtirmoqda. Dastlabki partiyalar yil oxiriga qadar yetib kelishi kutilmoqda.",
+   "summary": "Oʻzbekiston dekabr va yanvar oylarida Qozogʻiston, Xitoy, Ozarbayjon va Turkmanistondan jami 25 ming tonnagacha benzin import qilishni rejalashtirmoqda. Dastlabki…",
    "url": "https://kun.uz/news/2026/12/25/dekabr-va-yanvar-oylarida-tort-davlatdan-benzin-import-qilinadi-66572",
    "image": "https://storage.kun.uz/source/1/RDHXHOVjxdQs7wroR_byTHWhhz9Ais-d.webp",
-   "section": "Iqtisodiyot",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-25T21:06+05:00"
@@ -132,10 +187,10 @@
   {
    "source": "daryo",
    "title": "O‘zbekiston dekabr va yanvar oylarida to‘rt davlatdan benzin import qiladi",
-   "summary": "Qozog‘istondan 10 ming tonnagacha, Xitoydan 10 ming tonna AI-92 markali, Ozarbayjondan 5 ming tonnagacha benzin yetkazib berilishi kutilmoqda. Turkmanistondan esa tabiiy gazdan ishlab chiqarilgan ECO-93 markali benzin import qilinadi.",
+   "summary": "Qozog‘istondan 10 ming tonnagacha, Xitoydan 10 ming tonna AI-92 markali, Ozarbayjondan 5 ming tonnagacha benzin yetkazib berilishi kutilmoqda. Turkmanistondan…",
    "url": "https://daryo.uz/2026/12/25/ozbekiston-dekabr-va-yanvar-oylarida-tort-davlatdan-benzin-import-qiladi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/11/c5896dc4fd3ac286d01232700ce501ddc31a2733b26939bbe4b19c5902fd829c.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-25T19:56+05:00"
@@ -143,54 +198,32 @@
   {
    "source": "kun",
    "title": "Sifatli taʼlim yili va elektromobillarga imtiyoz - mahalliy dayjest",
-   "summary": "2027-yil – «Sifatli taʼlim va ilgʻor ilm-fan yili» deb eʼlon qilindi. Prezident «Oʻzbekneftgaz» sobiq rahbari va sobiq energetika vazirini xiyonatchi dedi. Elektromobil uchun utilizatsiya yigʻimi bekor qilinadi. Yangi Toshkentda Javohir Sindarov nomidagi shaxmat maktabi ochiladi. Bolalarning ijtimoi",
+   "summary": "2027-yil – «Sifatli taʼlim va ilgʻor ilm-fan yili» deb eʼlon qilindi. Prezident «Oʻzbekneftgaz» sobiq rahbari va sobiq energetika vazirini xiyonatchi dedi…",
    "url": "https://kun.uz/news/2026/12/25/sifatli-talim-yili-va-elektromobillarga-imtiyoz-mahalliy-dayjest-66568",
    "image": "https://storage.kun.uz/source/1/HQOSzBkCEag3w6IYx64KV8AVwJDSNiCe.jpg",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-25T19:25+05:00"
   },
   {
    "source": "daryo",
-   "title": "Qirg‘iziston energetika vaziri elektr ta’minotidagi uzilishlar uchun xalqdan uzr so‘radi",
-   "summary": "Mamlakatda elektr energiyasi iste’moli keskin oshgan. Bishkekning ayrim hududlari to‘rt yarim soat davomida elektrsiz qolgan.",
-   "url": "https://daryo.uz/2026/12/25/qirgiziston-energetika-vaziri-elektr-taminotidagi-uzilishlar-uchun-xalqdan-uzr-soradi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/25/645db5882d734c5780c3cfa3b7fc3841fa0298b37d18952378439546cad3b9ae.webp",
-   "section": "Markaziy Osiyo",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-25T19:15+05:00"
-  },
-  {
-   "source": "daryo",
    "title": "Tailanddan O‘zbekistongacha: sayyohlardan soliq undiradigan mamlakatlar",
-   "summary": "Yaqinda Tailand hukumati xorijiy sayyohlardan mamlakatga kirishda qo‘shimcha yig‘im undirish rejasini ma’qulladi. Aslida bunday amaliyot dunyoning ko‘plab mamlakatlarida, jumladan, O‘zbekistonda ham mavjud. Biroq to‘lov miqdori, uni undirish tartibi va tushgan mablag‘lar qanday maqsadlarda sarflanis",
+   "summary": "Yaqinda Tailand hukumati xorijiy sayyohlardan mamlakatga kirishda qo‘shimcha yig‘im undirish rejasini ma’qulladi. Aslida bunday amaliyot dunyoning ko‘plab…",
    "url": "https://daryo.uz/2026/12/25/tailanddan-ozbekistongacha-sayyohlardan-soliq-undiradigan-mamlakatlar/",
    "image": "https://gocdn.daryo.uz/large/2026/12/25/d1d42e41a9d607c80f3a7348c92ad93e7b068063763436203353b953e7d9a29c.webp",
-   "section": "Dunyo",
+   "section": "dunyo",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-25T18:58+05:00"
   },
   {
-   "source": "daryo",
-   "title": "Olmaotaliklar kommunal xizmatlar narxining keskin oshishidan shikoyat qildi",
-   "summary": "So‘nggi uch yil ichida shaharda tabiiy gaz narxi deyarli ikki baravar, sovuq suv va kanalizatsiya tariflari esa 3,5 baravardan ko‘proq qimmatlashgani ma’lum bo‘ldi.",
-   "url": "https://daryo.uz/2026/12/25/olmaotaliklar-kommunal-xizmatlar-narxining-keskin-oshishidan-shikoyat-qildi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/25/e9872f390de17c0a5449c7bfb0fa2dd08c20458d28443d3d824ec1c37b443abb.webp",
-   "section": "Qozog‘iston",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-25T18:41+05:00"
-  },
-  {
    "source": "kun",
    "title": "“Hozir birovga ishonadigan zamon emas”. Prezident 2026-yilda armiya uchun $1,2 mlrd pul sarflanganini aytdi",
-   "summary": "Prezident Shavkat Mirziyoyevning taʼkidlashicha, 1991-yildan 2016-yilgacha Oʻzbekiston armiyasini jihozlashga jami 800 million dollar sarflangan. Oxirgi 10 yilda esa Oʻzbekistonning mudofaa xarajatlari 5,5 milliard dollardan oshgan.",
+   "summary": "Prezident Shavkat Mirziyoyevning taʼkidlashicha, 1991-yildan 2016-yilgacha Oʻzbekiston armiyasini jihozlashga jami 800 million dollar sarflangan. Oxirgi 10 yilda esa…",
    "url": "https://kun.uz/news/2026/12/25/hozir-birovga-ishonadigan-zamon-emas-prezident-2026-yilda-armiya-uchun-12-mlrd-pul-sarflanganini-aytdi-66564",
    "image": "https://storage.kun.uz/source/1/dwQ6QBLc9kM9xiTBEHzncSuJwNps3NVK.jpg",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-25T18:22+05:00"
@@ -198,10 +231,10 @@
   {
    "source": "kun",
    "title": "2027-yildan xorijga ishga yuborish xususiy sektorga oʻtadi. Tizim qanday nazorat qilinadi?",
-   "summary": "Kelgusi yildan fuqarolarni xorijga ishga yuborish vakolati toʻliq xususiy bandlik agentliklariga topshirilishi rejalashtirilmoqda. Bu jarayon qanday nazorat qilinadi va migrantlar aldanib qolsa, zararni kim qoplaydi? Kun.uz muxbiri matbuot anjumanida Migratsiya agentligidan shu va boshqa savollarga ",
+   "summary": "Kelgusi yildan fuqarolarni xorijga ishga yuborish vakolati toʻliq xususiy bandlik agentliklariga topshirilishi rejalashtirilmoqda. Bu jarayon qanday nazorat qilinadi…",
    "url": "https://kun.uz/news/2026/12/25/2027-yildan-xorijga-ishga-yuborish-xususiy-sektorga-otadi-tizim-qanday-nazorat-qilinadi-66542",
    "image": "https://storage.kun.uz/source/1/Llq-njAKCIkeZWk4u75LNUAt4D3vav4L.jpg",
-   "section": "Iqtisodiyot",
+   "section": "iqtisodiyot",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-25T18:15+05:00"
@@ -212,7 +245,7 @@
    "summary": "O‘zbekistonda 2030-yilgacha oltin ishlab chiqarish hajmi 175 tonnaga, mis ishlab chiqarish hajmi esa 500 ming tonnaga yetkaziladi.",
    "url": "https://daryo.uz/2026/12/25/toshkentda-xalqaro-oltin-birjasi-tashkil-etiladi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/25/be57bdb30d323b57c32f45d42c2f546b3d46490bfb10be192df05ddef9a6e20a.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-25T18:08+05:00"
@@ -234,7 +267,7 @@
    "summary": "Prezident gidroenergetika sobiq rahbarlarini tanqid qilib, sohaga notoʻgʻri odamlar qoʻyilganini tan oldi.",
    "url": "https://kun.uz/news/2026/12/25/kopchiligi-turmada-otiribdi-hozir-prezident-gidroenergetika-sohasining-sobiq-rahbarlari-haqida-66561",
    "image": "https://storage.kun.uz/source/1/fqPaCJzthY1rBB3aAt-aWOkxhhqL9Yyx.jpg",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-25T17:38+05:00"
@@ -300,7 +333,7 @@
    "summary": "Prezident yoqilgʻi-energetika sohasidagi vaziyat, tabiiy gaz qazib olish hajmi qisqarishi va elektr energetikasini yanada rivojlantirish rejalari haqida gapirdi.",
    "url": "https://kun.uz/news/2026/12/25/prezident-elektrdan-foydalanishda-tejamkorlikka-chaqirdi-66554",
    "image": "https://storage.kun.uz/source/1/rAxG_aDfJR-1DVlhGbjjGYerTn_FJjdo.jpg",
-   "section": "Oʻzbekiston",
+   "section": "uzbekiston",
    "topic": "economy",
    "lang": "uz",
    "published": "2026-12-25T17:01+05:00"
@@ -326,17 +359,6 @@
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-25T16:06+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "O‘zbekistonda 2027-yilda Qonunchilik palatasining har bir deputati va senatorga 6,5 mlrd so‘mdan ajratiladi",
-   "summary": "Mahallalardagi muammolarni hal etish uchun Qonunchilik palatasi deputatlariga ajratiladigan mablag‘lar ikki baravar oshirilib, 1 trillion so‘mga yetkaziladi.",
-   "url": "https://daryo.uz/2026/12/25/ozbekistonda-2027-yilda-qonunchilik-palatasining-har-bir-deputati-va-senatorga-6-5-mlrd-somdan-ajratiladi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/25/4aa9ac9f752a0c6d58764a639ec80232e69856c03cec51e299fb43572879e124.webp",
-   "section": "uzbekistan",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-25T16:01+05:00"
   },
   {
    "source": "kun",
@@ -603,17 +625,6 @@
    "published": "2026-12-25T10:58+05:00"
   },
   {
-   "source": "kun",
-   "title": "Deputat va senatorlar qayta tayyorlov kursisiz ham sudya boʻlishi mumkin",
-   "summary": "Oʻzbekistonda ayrim toifadagi mansabdor shaxslarni kasbiy qayta tayyorlash kurslarida majburiy oʻqimasdan sudyalik lavozimiga tayinlash imkoniyati belgilandi…",
-   "url": "https://kun.uz/news/2026/12/25/deputat-va-senatorlar-qayta-tayyorlov-kursisiz-ham-sudya-bolishi-mumkin-66416",
-   "image": "https://storage.kun.uz/source/1/gpzdACcP6uCH-FLdgi3uCrwq3_hA2fa-.png",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-25T10:55+05:00"
-  },
-  {
    "source": "kursiv",
    "title": "Курс доллара в банках Узбекистана сегодня, 25 декабря: где выгоднее купить и продать",
    "summary": "Актуальные курсы и калькулятор доллара к суму",
@@ -700,17 +711,6 @@
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-25T08:35+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Deputatlar vakolatini muddatidan oldin tugatish tartibi oʻzgarishi mumkin",
-   "summary": "Oʻzbekistonda saylov okruglarini shakllantirish boʻyicha yangi tartib taklif etilmoqda. Tashabbus saylov okruglaridagi saylovchilar soni oʻrtasidagi tafovutni cheklash…",
-   "url": "https://kun.uz/news/2026/12/25/deputatlar-vakolatini-muddatidan-oldin-tugatish-tartibi-ozgarishi-mumkin-66363",
-   "image": "https://storage.kun.uz/source/1/T3-3kN2BK7zQLbRPUnljfp16K7fFO9wK.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-25T08:30+05:00"
   }
  ]
 }
