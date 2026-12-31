@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T20:35+05:00",
+ "generated": "2027-01-01T02:41+05:00",
  "days": [
-  "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "sources": {
   "kun": {
@@ -19,6 +19,50 @@
   }
  },
  "items": [
+  {
+   "source": "kun",
+   "title": "Oʻzini oʻzi band qilganlar uchun ijtimoiy soliq toʻlash majburiy boʻladi",
+   "summary": "Amaldagi tartibga koʻra, oʻzini oʻzi band qilgan shaxslar mehnat stajini hisoblash uchun ixtiyoriy ravishda yiliga kamida bir bazaviy hisoblash miqdorida ijtimoiy soliq toʻlashi mumkin edi.",
+   "url": "https://kun.uz/news/2026/12/31/ozini-ozi-band-qilganlar-uchun-ijtimoiy-soliq-tolash-majburiy-boladi-67260",
+   "image": "https://storage.kun.uz/source/1/V6bS15_peGlN-1VSWWdjDIf6h2iNT-fo.webp",
+   "section": "Iqtisodiyot",
+   "topic": "economy",
+   "lang": "uz",
+   "published": "2026-12-31T22:06+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "O‘zbekistonda 143 ta madaniy meros obyektini restavratsiya qilish va ta’mirlash uchun 425 mlrd so‘mlik shartnomalar tuzildi",
+   "summary": "2026-yilning 11 oyida mazkur shartnomalar doirasida 184 mlrd so‘m moliyalashtirilgan. Shundan 180 mlrd so‘mi bevosita restavratsiya va ta’mirlash ishlarini amalga oshirayotgan pudratchilarga yo‘naltirilgan.",
+   "url": "https://daryo.uz/2026/12/31/ozbekistonda-143-ta-madaniy-meros-obyektini-restavratsiya-qilish-va-tamirlash-uchun-425-mlrd-somlik-shartnomalar-tuzildi/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/31/b23c96f9d6c254e99de101babf340030a3eaa5fe9187e6ab3c4f324bdeb663e9.webp",
+   "section": "O‘zbekiston",
+   "topic": "finance",
+   "lang": "uz",
+   "published": "2026-12-31T21:40+05:00"
+  },
+  {
+   "source": "daryo",
+   "title": "Shavkat Mirziyoyevni bir necha davlat rahbarlari Yangi yil munosabati bilan tabrikladi",
+   "summary": "O‘zbekiston prezidenti nomiga xorijiy davlatlar va hukumatlar, parlamentlar, xalqaro va mintaqaviy tashkilotlar hamda yetakchi moliya institutlari rahbarlaridan tabrik va tilaklar kelmoqda.",
+   "url": "https://daryo.uz/2026/12/31/shavkat-mirziyoyevni-bir-necha-davlat-rahbarlari-yangi-yil-munosabati-bilan-tabrikladi-2/",
+   "image": "https://gocdn.daryo.uz/large/2026/12/31/57aab3a3a0874f323d2a0e0ced240e1dd5da67bf80df2460651f302f57c21cc0.webp",
+   "section": "O‘zbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-31T21:11+05:00"
+  },
+  {
+   "source": "kun",
+   "title": "Oʻzbekiston prezidenti va xalqiga xorijiy hamkorlardan qutlovlar kelmoqda",
+   "summary": "Qutlovlar mualliflari Oʻzbekiston yetakchisiga mustahkam sogʻlik va davlatchilik faoliyatida yangi muvaffaqiyatlar, Oʻzbekistonning koʻp millatli xalqiga esa tinchlik-osoyishtalik, farovonlik va ravnaq tilamoqda.",
+   "url": "https://kun.uz/news/2026/12/31/ozbekiston-prezidenti-va-xalqiga-xorijiy-hamkorlardan-qutlovlar-kelmoqda-67256",
+   "image": "https://cdnpresona.kundalik.xyz/2026/11/12/07/28/k7iXX06N7eCXjXF0nA.png",
+   "section": "Oʻzbekiston",
+   "topic": "politics",
+   "lang": "uz",
+   "published": "2026-12-31T20:50+05:00"
+  },
   {
    "source": "kun",
    "title": "Mundial taʼmi, shaxmat toji va energetikadagi “xiyonat” - yil dayjesti",
@@ -121,10 +165,10 @@
   {
    "source": "daryo",
    "title": "O‘zbekistonda tadbirkor jarima ustidan shikoyat qilganda uning ijrosini to‘xtatib turish taklif etildi",
-   "summary": "Qonun loyihasida soliq organlari qarorlari ustidan shikoyat berilganda qo‘shimcha soliq va yig‘imlarni undirish hamda moliyaviy sanksiyalar qo‘llanishini to‘xtatib turish ham nazarda tutilgan.",
+   "summary": "Qonun loyihasida soliq organlari qarorlari ustidan shikoyat berilganda qo‘shimcha soliq va yig‘imlarni undirish hamda moliyaviy sanksiyalar qo‘llanishini…",
    "url": "https://daryo.uz/2026/12/31/ozbekistonda-tadbirkor-jarima-ustidan-shikoyat-qilganda-uning-ijrosini-toxtatib-turish-taklif-etildi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/31/a58f395674153922c5f6f23dde29b234f9cd8e936b2674e73220a64727f7036a.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-31T14:18+05:00"
@@ -146,7 +190,7 @@
    "summary": "2027/28-o‘quv yilidan nodavlat kasbiy ta’lim tashkilotlariga ustuvor sohalar bo‘yicha qabul qilingan o‘quvchilarning 50 foiziga davlat granti ham ajratiladi.",
    "url": "https://daryo.uz/2026/12/31/ozbekistonda-nodavlat-kasbiy-talimda-25-ming-dollarlik-depozit-talabi-bekor-qilinadi/",
    "image": "https://gocdn.daryo.uz/large/2026/12/31/2b391069e493ff1cdf66f34d5ab335e702c1a3661d8879632f9b8fe66adaf03c.webp",
-   "section": "O‘zbekiston",
+   "section": "uzbekistan",
    "topic": "finance",
    "lang": "uz",
    "published": "2026-12-31T13:29+05:00"
@@ -271,325 +315,6 @@
    "topic": "politics",
    "lang": "uz",
    "published": "2026-12-31T08:10+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "O‘zbekistonda soliqni hisoblab chiqarish va to‘lashning soddalashtirilgan tartibi joriy etiladi",
-   "summary": "Umumiy ovqatlanish, savdo va xizmat ko‘rsatish sohalarida mazkur tartibni tanlagan soliq to‘lovchilar uchun soliq stavkasi 6 foiz, foyda solig‘i stavkasi esa…",
-   "url": "https://daryo.uz/2026/12/31/ozbekistonda-soliqni-hisoblab-chiqarish-va-tolashning-soddalashtirilgan-tartibi-joriy-etiladi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/31/f19c17b5711a8c6e1fe7f0f91733dd7f3cc7a6705b39b176b9d5e8abbe1a14ab.webp",
-   "section": "uzbekistan",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-31T08:08+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "В Узбекистане утвердили государственный бюджет на 2027 год: на сколько вырастет экономика",
-   "summary": "Одним из главных направлений расходов останется соцсфера",
-   "url": "https://uz.kursiv.media/2026-12-30/v-uzbekistane-utverdili-gosudarstvennyj-byudzhet-na-2027-god-na-skolko-vyrastet-ekonomika/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-30T22:20+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Qirgʻizistonda sanksiyalarni chetlab oʻtishda ishtirok etgan 96 ta kompaniya tugatildi",
-   "summary": "Qirgʻiziston Rossiyaga qarshi xalqaro sanksiyalarni chetlab oʻtishda ishtirok etgani gumon qilingan 96 ta kompaniyani tugatdi, yana 60 ta korxona faoliyati…",
-   "url": "https://kun.uz/news/2026/12/30/qirgizistonda-sanktsiyalarni-chetlab-otishda-ishtirok-etgan-96-ta-kompaniya-tugatildi-67154",
-   "image": "https://storage.kun.uz/source/1/1dRFqG3sdYVivNoo18IHtZK2LHaqrRjE.webp",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-30T22:16+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "Putin va Tramp yanvar oyida tinchlik muzokaralarining yangi bosqichini o‘tkazishga kelishib oldi",
-   "summary": "Muzokaralar Abu Dabida AQSH vakillari ishtirokida o‘tadi. Noyabr oyidagi uchrashuvda hududlar masalasi ochiq qolgandi.",
-   "url": "https://daryo.uz/2026/12/30/putin-va-tramp-yanvar-oyida-tinchlik-muzokaralarining-yangi-bosqichini-otkazishga-kelishib-oldi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/30/e4bb2b19b90888cb6fe4ff310d09450606caec83239b16123c9d7b0020b8555e.webp",
-   "section": "dunyo",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-30T21:39+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Soliqni hisoblash va toʻlashning soddalashtirilgan tartibi joriy etiladi",
-   "summary": "Umumiy ovqatlanish, savdo va xizmat koʻrsatish sohasidagi ayrim tadbirkorlar uchun soliq toʻlashning soddalashtirilgan tartibi joriy etiladi. Yangi tartibda soliq…",
-   "url": "https://kun.uz/news/2026/12/30/soliqni-hisoblash-va-tolashning-soddalashtirilgan-tartibi-joriy-etiladi-67151",
-   "image": "https://storage.kun.uz/source/1/_Qi6uh7GGJaaR0uO_IRhJITiduwdkqEc.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T21:30+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Putin va Tramp Ukraina boʻyicha tinchlik muzokaralarining yangi bosqichini kelishib oldi",
-   "summary": "Vladimir Putin va Donald Tramp Rossiya-Ukraina urushini yakunlash boʻyicha muzokaralarni yanvar oyida Abu-Dabida davom ettirishga kelishib oldi.",
-   "url": "https://kun.uz/news/2026/12/30/putin-va-tramp-ukraina-boyicha-tinchlik-muzokaralarining-yangi-bosqichini-kelishib-oldi-67148",
-   "image": "https://storage.kun.uz/source/1/nEf8ZsdPC5mhxjcbyFAIm-iw68vocjV7.jpg",
-   "section": "jahon",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-30T21:00+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "1-yanvardan uy-joy va yer soligʻi stavkalari oshiriladi",
-   "summary": "2027-yil 1-yanvardan aholi va tashkilotlar uchun mol-mulk hamda yer soligʻi stavkalari oshiriladi. Yangi stavkalar «Soliq va byudjet siyosatining 2027-yilga…",
-   "url": "https://kun.uz/news/2026/12/30/1-yanvardan-uy-joy-va-er-soligi-stavkalari-oshiriladi-67146",
-   "image": "https://storage.kun.uz/source/1/PJBEyedPCXfoY_UVq-IOVA73OraY-kCv.png",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T20:41+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Банки обяжут возмещать деньги клиентам, пострадавшим от кибермошенников по их вине",
-   "summary": "Деньги вернут, если хищение произошло из-за несоблюдения финансовыми организациями требований кибербезопасности",
-   "url": "https://uz.kursiv.media/2026-12-30/banki-obyazhut-vozmeshhat-dengi-klientam-postradavshim-ot-kibermoshennikov-po-ih-vine/",
-   "image": "",
-   "section": "Новости",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-30T20:23+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Bank mobil ilovalarining ayrim funksiyalari vaqtincha cheklanishi mumkin",
-   "summary": "Oʻzbekistonda banklarning raqamli xizmatlari barqarorligini taʼminlash va kiberhujumlarga qarshi kurashish choralari kuchaytiriladi. Markaziy bankda tijorat banklari…",
-   "url": "https://kun.uz/news/2026/12/30/bank-mobil-ilovalarining-ayrim-funktsiyalari-vaqtincha-cheklanishi-mumkin-67142",
-   "image": "https://storage.kun.uz/source/1/YopMYVN60KvKCTvA7YMNoCuMbD-kTWhA.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T20:15+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "2027-yilgi qoʻshimcha dam olish kunlari va hokimliklarga berilgan muhlat - mahalliy dayjest",
-   "summary": "Kunning muhim yangiliklari bilan tanishtiramiz.",
-   "url": "https://kun.uz/news/2026/12/30/2027-yilgi-qoshimcha-dam-olish-kunlari-va-hokimliklarga-berilgan-muhlat-mahalliy-dayjest-67135",
-   "image": "https://storage.kun.uz/source/1/Qwz-GS3hEynRacH79-3Ds8kSS3Zu8GAo.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-30T19:37+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "O‘zbekistonda 2027-yil uchun davlat byudjeti to‘g‘risidagi qonun qabul qilindi",
-   "summary": "Kelgusi yilda mamlakat iqtisodiyoti 7 foizga o‘sishi, inflyatsiya darajasi 6 foizni tashkil etishi prognoz qilinmoqda. Umumiy fiskal taqchillikning cheklangan…",
-   "url": "https://daryo.uz/2026/12/30/ozbekistonda-2027-yil-uchun-davlat-byudjeti-togrisidagi-qonun-qabul-qilindi/",
-   "image": "https://gocdn.daryo.uz/large/2026/12/30/349a1e48d21123b78c9519e3d147e71be171da8b1e7110e368906cba97a4523e.webp",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T19:27+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Prezident 2027-yilgi Davlat byudjeti toʻgʻrisidagi qonunni imzoladi",
-   "summary": "Shavkat Mirziyoyev 2027-yil uchun Davlat byudjeti toʻgʻrisidagi qonunni imzoladi. Unga koʻra, kelgusi yilda iqtisodiy oʻsish 7 foiz, inflyatsiya esa 6 foiz darajasida…",
-   "url": "https://kun.uz/news/2026/12/30/prezident-2027-yilgi-davlat-byudjeti-togrisidagi-qonunni-imzoladi-67132",
-   "image": "https://storage.kun.uz/source/1/JuLWxs6vEYXEGMYJmiqVAJkg4VEAGXYk.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T19:04+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Курс доллара на 31 декабря вырос до 12 303 сумов",
-   "summary": "Рубль за день упал за день на 2,17 сума",
-   "url": "https://uz.kursiv.media/2026-12-30/kurs-dollara-na-31-dekabrya/",
-   "image": "",
-   "section": "Новости",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-30T17:47+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Taksichilar benzin va propan xaridida toʻlangan soliqni qanday qaytarib oladi?",
-   "summary": "Taksichi, kuryer va yuk tashuvchilar endi benzin va propanga ketgan pulining bir qismini, oyiga 707 ming soʻmgacha qaytarib olish imkoniyati bor. Keshbek miqdori…",
-   "url": "https://kun.uz/news/2026/12/30/taksichilar-benzin-va-propan-xaridida-tolangan-soliqni-qanday-qaytarib-oladi-66938",
-   "image": "https://storage.kun.uz/source/1/PwAHwe83_-CyM3VAFXfGMoBcTB1PWfmX.jpg",
-   "section": "uzbekiston",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T17:40+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Может ли Ташкент стать новым центром торговли золотом",
-   "summary": "Узбекистан планирует создать международную биржу золота в Ташкенте. Собственная сырьевая база и стремительный рост ювелирной промышленности позволяют стране претендовать на роль регионального центра торговли драгоценными металлами. Однако на рынке сохраняются правовые барьеры, затрагивающие интересы",
-   "url": "https://uz.kursiv.media/opinions/mozhet-li-tashkent-stat-novym-czentrom-torgovli-zolotom/",
-   "image": "",
-   "section": "Мнения",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-30T17:21+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "70 ta startapga 5 million dollar: President Tech Award tanlovi qanday oʻtdi?",
-   "summary": "13-dekabr kuni Oʻzbekistonning eng yirik texnologik tanlovlaridan biri – President Tech Award 2026 gʻoliblari taqdirlandi. Uch trek boʻyicha 70 ta startap gʻolib deb…",
-   "url": "https://kun.uz/news/2026/12/30/70-ta-startapga-5-million-dollar-president-tech-award-tanlovi-qanday-otdi-67110",
-   "image": "https://storage.kun.uz/source/1/jFzyFEQ3CieOFU3u_T02wpVkACBLw1ju.jpg",
-   "section": "uzbekiston",
-   "topic": "finance",
-   "lang": "uz",
-   "published": "2026-12-30T17:00+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Каким был 2026 год для фондового рынка Узбекистана и что дальше",
-   "summary": "Kursiv Uzbekistan поговорил об этом с экспертами",
-   "url": "https://uz.kursiv.media/2026-12-30/fondovyj-rynok-uzbekistana-itogi-2026-goda-i-prognoz-na-2027-j/",
-   "image": "",
-   "section": "Инвестиции",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-30T16:30+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Как военнослужащим Узбекистана получить пожизненную пенсию",
-   "summary": "Новые правила также распространяются на сотрудников МВД и Таможенного комитета",
-   "url": "https://uz.kursiv.media/2026-12-30/pensiya-za-vyslugu-let/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-30T15:56+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Не все тайны законны — хокимиятам поручили открыть закрытые документы",
-   "summary": "Также хокимияты должны проверить законность расходов",
-   "url": "https://uz.kursiv.media/2026-12-30/hokimiyaty-dolzhny-v-techenie-dvuh-nedel-rassekretit-neobosnovanno-zakrytye-dokumenty/",
-   "image": "",
-   "section": "Новости",
-   "topic": "politics",
-   "lang": "ru",
-   "published": "2026-12-30T15:35+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Онлайн-торговля в Узбекистане набирает обороты: как растет рынок и чего ему не хватает",
-   "summary": "К 2040 году спрос на склады для электронной торговли в Узбекистане может достичь 1–1,2 млн кв. м",
-   "url": "https://uz.kursiv.media/2026-12-30/rynok-elektronnoi-torgovli-v-uzbekistane/",
-   "image": "",
-   "section": "Новости",
-   "topic": "economy",
-   "lang": "ru",
-   "published": "2026-12-30T14:56+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Buxoro viloyatining ikki tumaniga yangi hokimlar tayinlandi",
-   "summary": "Buxoro tumani hokimi Anvarjon Ochilov va Kogon tumani hokimi Otabek Qozoqov lavozimini tark etdi. Ularning oʻrnini mos ravishda Otabek Akiyev va Erkin Fayzullayev…",
-   "url": "https://kun.uz/news/2026/12/30/buxoro-viloyatining-ikki-tumaniga-yangi-hokimlar-tayinlandi-67100",
-   "image": "https://storage.kun.uz/source/1/EBNuR5w7OJ9EkDky8HKBxcfyVJXw1G60.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-30T13:40+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Хоким Сурхандарьи поручил не отключать свет по графику на праздники",
-   "summary": "Хоким области также раскритиковал работу аварийных бригад",
-   "url": "https://uz.kursiv.media/2026-12-30/hokim-surhandari/",
-   "image": "",
-   "section": "Новости",
-   "topic": "politics",
-   "lang": "ru",
-   "published": "2026-12-30T13:15+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Курс доллара в банках Узбекистана сегодня, 30 декабря: где выгоднее купить и продать",
-   "summary": "Актуальные курсы и калькулятор доллара к суму",
-   "url": "https://uz.kursiv.media/2026-12-30/kurs-dollara-uzbekistan/",
-   "image": "",
-   "section": "Банки и финансы",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-30T12:14+05:00"
-  },
-  {
-   "source": "daryo",
-   "title": "O‘zbekiston noyabrda 1,24 mlrd dollarlik oltin eksport qildi",
-   "summary": "Mamlakatda oltin eksporti o‘tgan yilga nisbatan ikki barobardan ko‘proqqa kamaydi. Umumiy eksportdagi ulushi esa 12 foizdan past bo‘ldi.",
-   "url": "https://daryo.uz/2026/12/30/ozbekiston-noyabrda-1-24-mlrd-dollarlik-oltin-eksport-qildi/",
-   "image": "https://gocdn.daryo.uz/og/2026/12/30/782de52ad4726464d53895a6d515b0720cc0af4cd6946deb768e03703d6b88e3.webp",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T11:05+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Hokimliklarga asossiz yashirilgan hujjatlarni eʼlon qilish uchun ikki hafta muhlat berildi",
-   "summary": "Oʻzbekistonda mahalliy hokimliklar tomonidan qabul qilingan ayrim hujjatlarning asossiz ravishda yopiq saqlanayotgani tanqid qilindi. Hokimliklarga bunday…",
-   "url": "https://kun.uz/news/2026/12/30/hokimliklarga-asossiz-yashirilgan-hujjatlarni-elon-qilish-uchun-ikki-hafta-muhlat-berildi-67069",
-   "image": "https://storage.kun.uz/source/1/zzYbNRaVO3S5cFAQ2N6mw6fOURS-guXS.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-30T11:00+05:00"
-  },
-  {
-   "source": "kursiv",
-   "title": "Ташкент намерен привлечь $12 млрд инвестиций в 2027 году",
-   "summary": "В планах запустить проекты в столице общей стоимостью $10 млрд",
-   "url": "https://uz.kursiv.media/2026-12-30/investiczii-v-tashkent/",
-   "image": "",
-   "section": "Инвестиции",
-   "topic": "finance",
-   "lang": "ru",
-   "published": "2026-12-30T10:42+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Oʻzbekistonda import eksportdan 15,5 milliard dollarga oshib ketdi",
-   "summary": "Oʻzbekistonning tashqi savdo aylanmasi 2026-yilning dastlabki 11 oyida 83,3 milliard dollarga yetdi. Import hajmining eksportga nisbatan tezroq oʻsishi natijasida…",
-   "url": "https://kun.uz/news/2026/12/30/ozbekistonda-import-eksportdan-155-milliard-dollarga-oshib-ketdi-67041",
-   "image": "https://storage.kun.uz/source/1/yM72M1EJV53JZS1fKk2pwwpXW3kaH3nI.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T09:20+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Oʻzbekistonning oltin savdosidan daromadi qisqardi",
-   "summary": "Oʻzbekiston 2026-yilning yanvar–noyabr oylarida 4 milliard 47,7 million dollarlik oltin eksport qildi. Bu oʻtgan yilning mos davriga nisbatan 58,7 foizga kam.",
-   "url": "https://kun.uz/news/2026/12/30/ozbekistonga-oltin-savdosidan-qariyb-6-mlrd-dollar-kam-pul-tushdi-67033",
-   "image": "https://storage.kun.uz/source/1/KVywbnBoi-M4Q4NmxhrqrFQO05dLYoJc.jpg",
-   "section": "iqtisodiyot",
-   "topic": "economy",
-   "lang": "uz",
-   "published": "2026-12-30T08:40+05:00"
-  },
-  {
-   "source": "kun",
-   "title": "Prezidentning sport boʻyicha vakili lavozimidan ozod etildi",
-   "summary": "Oʻzbekiston prezidentining sport boʻyicha vakili Odil Abdurahmonov qariyb bir yarim yillik faoliyatidan soʻng lavozimidan ozod etildi. U muqaddam prezident…",
-   "url": "https://kun.uz/news/2026/12/30/prezidentning-sport-boyicha-vakili-lavozimidan-ozod-etildi-67029",
-   "image": "https://storage.kun.uz/source/1/cNBeREZjLAfBX4SvmTaFfW-MEwIDAaOy.jpg",
-   "section": "uzbekiston",
-   "topic": "politics",
-   "lang": "uz",
-   "published": "2026-12-30T08:20+05:00"
   }
  ]
 }
